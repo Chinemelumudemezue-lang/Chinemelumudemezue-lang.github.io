@@ -1,0 +1,569 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Engineering portfolio of Chinemelum Udemezue — Civil Engineer interested in energy, environmental engineering and industrial decarbonisation.">
+  <title>Chinemelum Udemezue | Engineering Portfolio</title>
+
+  <style>
+    :root {
+      --navy: #14283f;
+      --blue: #315b78;
+      --gold: #c69b5b;
+      --cream: #f7f6f2;
+      --white: #ffffff;
+      --text: #344252;
+      --muted: #687887;
+      --line: #e4e7e9;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      min-height: 72px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-weight: 800;
+      letter-spacing: 1px;
+      font-size: 18px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: var(--navy);
+      color: var(--white);
+      padding: 105px 0 100px;
+    }
+
+    .hero-content {
+      max-width: 790px;
+    }
+
+    .eyebrow {
+      color: #e2bd83;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 64px);
+      line-height: 1.12;
+      margin-bottom: 22px;
+      letter-spacing: -1.5px;
+    }
+
+    .hero p {
+      max-width: 670px;
+      font-size: 18px;
+      color: #d9e1e8;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 12px 23px;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .button:hover {
+      background: #e0b979;
+    }
+
+    section {
+      padding: 80px 0;
+      scroll-margin-top: 75px;
+    }
+
+    .section-label {
+      color: var(--gold);
+      font-weight: bold;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: clamp(27px, 4vw, 36px);
+      margin-bottom: 25px;
+      line-height: 1.25;
+    }
+
+    .intro {
+      max-width: 790px;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .light-section {
+      background: var(--white);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 27px;
+    }
+
+    .light-section .card {
+      background: var(--cream);
+    }
+
+    .card h3 {
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 17px;
+      padding: 5px 10px;
+      background: #eaf0f3;
+      color: var(--blue);
+      font-size: 11px;
+      border-radius: 3px;
+      font-weight: bold;
+    }
+
+    .timeline {
+      border-left: 2px solid var(--gold);
+      margin: 30px 0 0 8px;
+      padding-left: 28px;
+    }
+
+    .timeline-item {
+      margin-bottom: 35px;
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -36px;
+      top: 8px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .timeline-item h3 {
+      color: var(--navy);
+      font-size: 18px;
+    }
+
+    .date {
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: bold;
+      margin: 4px 0 9px;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 760px;
+    }
+
+    .vision {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .vision h2 {
+      color: var(--white);
+    }
+
+    .vision .intro {
+      color: #d9e1e8;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .contact-links a {
+      color: var(--blue);
+      font-weight: bold;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 3px;
+    }
+
+    footer {
+      background: #0d1d2d;
+      color: #bdc8d1;
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        padding: 16px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        gap: 12px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav class="container">
+      <a class="logo" href="#home">CU.</a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#vision">My Vision</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="eyebrow">Engineering · Environment · Energy</div>
+
+        <h1>Chinemelum Udemezue</h1>
+
+        <p>
+          Civil Engineer, aspiring energy professional, and lifelong learner
+          passionate about engineering solutions that support sustainable
+          infrastructure and a more responsible energy future.
+        </p>
+
+        <a class="button" href="#about">Explore My Portfolio</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-label">A little about me</div>
+        <h2>Engineering with purpose.</h2>
+
+        <p class="intro">
+          I am a Civil Engineering graduate of Covenant University, Nigeria,
+          where I graduated with First Class Honours and a CGPA of 4.75/5.00.
+          My academic journey strengthened my interest in understanding
+          engineering challenges and developing practical solutions.
+
+          <br><br>
+
+          My professional experience has exposed me to coastal and port
+          infrastructure consulting, engineering documentation, project
+          coordination, dredging quantity verification and site activities.
+          I enjoy combining technical analysis, problem-solving and
+          collaboration to support project delivery.
+
+          <br><br>
+
+          I am particularly interested in the intersection of environmental
+          and energy engineering, with a growing focus on industrial
+          decarbonisation, carbon management and more sustainable energy
+          production.
+        </p>
+      </div>
+    </section>
+
+    <section class="light-section" id="education">
+      <div class="container">
+        <div class="section-label">Academic background</div>
+        <h2>Education & achievements</h2>
+
+        <div class="cards">
+          <div class="card">
+            <h3>B.Eng. Civil Engineering</h3>
+            <p><strong>Covenant University, Nigeria</strong></p>
+            <p>2019 – 2024</p>
+            <p>
+              First Class Honours · CGPA: 4.75/5.00
+            </p>
+            <span class="tag">Academic Excellence</span>
+          </div>
+
+          <div class="card">
+            <h3>Academic Recognition</h3>
+            <p>
+              Registrar's Letter of Academic Excellence for achieving
+              the highest overall result in Waste Management Engineering
+              during the 2022/2023 academic session.
+            </p>
+            <span class="tag">2022/2023</span>
+          </div>
+
+          <div class="card">
+            <h3>Further Studies</h3>
+            <p>
+              Admitted to the MEng in Chemical and Petroleum Engineering
+              (Energy and Environment specialisation) at the University
+              of Calgary, Canada.
+            </p>
+            <p>Intended start: Fall 2027</p>
+            <span class="tag">Graduate Studies</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-label">Professional journey</div>
+        <h2>Engineering experience</h2>
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <h3>Graduate Engineer Consultant</h3>
+            <div class="date">CARES Group · July 2025 – Present</div>
+            <p>
+              Supporting coastal and port infrastructure consultancy
+              projects through engineering documentation, dredging
+              quantity verification, AutoCAD channel alignments and
+              cross-sections, technical reports, survey-related site
+              activities and project coordination.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <h3>Foundation Engineering Intern</h3>
+            <div class="date">TREVI Foundations</div>
+            <p>
+              Gained practical exposure to foundation engineering and
+              construction site activities, including site reporting,
+              resource scheduling, pile load and integrity testing,
+              and soil testing.
+            </p>
+          </div>
+
+        </div>
+
+        <p class="intro">
+          My experience has helped me appreciate the importance of
+          technical accuracy, teamwork, clear communication and
+          practical engineering judgement in project delivery.
+        </p>
+      </div>
+    </section>
+
+    <section class="light-section" id="research">
+      <div class="container">
+        <div class="section-label">Research & technical interests</div>
+        <h2>Research experience</h2>
+
+        <div class="card">
+          <h3>Assessment of Industrial Effluent in Arobieye Stream</h3>
+          <p>
+            My undergraduate research examined water quality and
+            potential pollution indicators associated with industrial
+            effluent. The study involved assessing parameters including
+            chemical oxygen demand, phosphate, cadmium and microbiological
+            indicators such as coliforms and E. coli.
+          </p>
+          <span class="tag">Environmental Engineering</span>
+          <span class="tag">Water Quality</span>
+          <span class="tag">Research</span>
+
+          <p style="margin-top: 20px;">
+            <strong>Publication:</strong> Scientific African (2025),
+            article e02781.
+          </p>
+
+          <!-- Add your publication link here when ready -->
+        </div>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <div class="container">
+        <div class="section-label">Beyond engineering</div>
+        <h2>Leadership & service</h2>
+
+        <div class="cards">
+          <div class="card">
+            <h3>Peer Tutoring & Mentoring</h3>
+            <p>
+              Supported fellow Civil Engineering students through
+              peer tutoring and academic mentoring, particularly
+              across the 300–500 levels.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Alumni Leadership</h3>
+            <p>
+              Serving in the Covenant University Civil Engineering
+              Alumni leadership team, contributing to alumni
+              engagement, student support initiatives and events.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Volunteer Service</h3>
+            <p>
+              Participated in university chapel service and
+              volunteering activities, developing a stronger
+              sense of responsibility, service and community.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vision" id="vision">
+      <div class="container">
+        <div class="section-label">Looking ahead</div>
+        <h2>My vision for the energy industry</h2>
+
+        <p class="intro">
+          I aspire to build a career at the intersection of energy and
+          environmental engineering, contributing to the transition
+          towards more sustainable industrial and energy systems.
+
+          <br><br>
+
+          I am particularly interested in carbon management, carbon
+          capture, utilisation and storage, methane mitigation,
+          industrial energy efficiency and emissions reduction within
+          the oil and gas sector.
+
+          <br><br>
+
+          Graduate study at the University of Calgary is an important
+          next step towards developing the specialised knowledge and
+          practical skills needed to contribute meaningfully to this
+          field.
+
+          <br><br>
+
+          Beyond my professional goals, I hope to mentor young women
+          aspiring to enter the energy industry and help make their
+          journeys easier through guidance, encouragement and
+          opportunities.
+        </p>
+      </div>
+    </section>
+
+    <section class="light-section" id="contact">
+      <div class="container">
+        <div class="section-label">Let's connect</div>
+        <h2>Get in touch</h2>
+
+        <p class="intro">
+          I welcome opportunities to connect with engineering
+          professionals, researchers, mentors and organisations
+          working towards better infrastructure and a more
+          sustainable energy future.
+        </p>
+
+        <div class="contact-links">
+          <!-- Replace the placeholder links with your actual details -->
+          <a href="YOUR_LINKEDIN_URL" target="_blank">LinkedIn</a>
+          <a href="mailto:YOUR_EMAIL_ADDRESS">Email</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Chinemelum Udemezue · Engineering Portfolio</p>
+  </footer>
+
+</body>
+</html>
