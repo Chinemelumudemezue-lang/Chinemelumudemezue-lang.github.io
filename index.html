@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,7 +6,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Chinemelum Udemezue | Engineering Portfolio</title>
 <meta name="description" content="The professional portfolio of Chinemelum Udemezue, Civil Engineer with interests in energy, environmental engineering and industrial decarbonisation.">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500;1,6..96,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -22,7 +22,6 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-
 html { scroll-behavior: smooth; }
 
 body {
@@ -196,7 +195,6 @@ main { max-width: 1180px; margin: auto; padding: 0 6%; }
 }
 
 .body-copy { color: var(--grey); font-size: 14px; }
-
 .body-copy p { margin-bottom: 16px; }
 
 .detail-grid {
@@ -283,6 +281,64 @@ main { max-width: 1180px; margin: auto; padding: 0 6%; }
   letter-spacing: 1px;
 }
 
+/* CARES professional experience gallery */
+
+.gallery-heading {
+  margin: 45px 0 22px;
+  padding-top: 25px;
+  border-top: 1px solid var(--line);
+}
+
+.gallery-heading h3 {
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-size: 30px;
+  font-weight: 500;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.gallery-heading p {
+  color: var(--grey);
+  font-size: 13px;
+  max-width: 620px;
+}
+
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.photo-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 12px;
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  background: var(--soft);
+}
+
+.photo-caption {
+  padding: 17px 8px 10px;
+}
+
+.photo-caption h4 {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.photo-caption p {
+  font-size: 12px;
+  color: var(--grey);
+  line-height: 1.7;
+}
+
 .vision {
   background: var(--ink);
   color: var(--white);
@@ -340,6 +396,8 @@ footer {
   .section-top { align-items: flex-start; flex-direction: column; }
   .entry { grid-template-columns: 1fr; gap: 10px; }
   .detail-grid { grid-template-columns: 1fr; }
+  .photo-gallery { grid-template-columns: 1fr; }
+  .photo-card img { height: 250px; }
   .vision { padding: 35px 25px; margin-bottom: 60px; }
 }
 </style>
@@ -373,9 +431,9 @@ footer {
     <span class="pill">Civil Engineering</span>
     <span class="pill">Energy & Environment</span>
   </div>
- <div class="hero-image">
-  <img src="Professional%20Headshot%202.jpg" alt="Professional portrait of Chinemelum Udemezue">
-</div>
+  <div class="hero-image">
+    <img src="Professional%20Headshot%202.jpg" alt="Professional portrait of Chinemelum Udemezue">
+  </div>
 </section>
 
 <section class="section" id="about">
@@ -386,7 +444,6 @@ footer {
     </div>
     <span class="section-number">PROFILE</span>
   </div>
-
   <div class="about-grid">
     <div class="about-note">
       <p>“I am interested in how engineering can help shape more resilient infrastructure and a more sustainable energy future.”</p>
@@ -418,7 +475,6 @@ footer {
     </div>
     <span class="section-number">LEARNING</span>
   </div>
-
   <div class="detail-grid">
     <article class="detail-card">
       <p class="label">2019 – 2024</p>
@@ -469,6 +525,78 @@ footer {
     </div>
   </article>
 
+  <div class="gallery-heading">
+    <h3>Selected professional experiences.</h3>
+    <p>A visual record of technical presentations, site visits and exposure to coastal and port infrastructure consultancy.</p>
+  </div>
+
+  <div class="photo-gallery">
+
+    <article class="photo-card">
+      <img src="CHINEMELUM%20PRESENTING.jpg"
+           alt="Chinemelum delivering a technical presentation on sheet pile retaining walls">
+      <div class="photo-caption">
+        <h4>Technical Presentation: Sheet Pile Retaining Walls</h4>
+        <p>Independently researched, prepared and delivered a technical presentation on sheet pile retaining walls, examining their engineering applications in retaining structures and waterfront infrastructure.</p>
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="CARES%20SITE%20EXPERIENCE.jpg"
+           alt="Chinemelum during a visit to the Sea Survival Swimming Pool project">
+      <div class="photo-caption">
+        <h4>Site Visit – Sea Survival Swimming Pool Project</h4>
+        <p>On-site during a professional visit to the Sea Survival Swimming Pool project.</p>
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="SEA%20SURVIVAL%20SITE%20VISIT.JPG"
+           alt="Sea Survival Swimming Pool project site">
+      <div class="photo-caption">
+        <h4>Sea Survival Swimming Pool Project – Site Inspection</h4>
+        <p>Photographic documentation of the project during a professional site visit, where I inspected the site as part of my exposure to project monitoring and valuation activities.</p>
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="CARES%20PRESENTATION%20SLIDES%201.png"
+           alt="Slide from a technical presentation on sheet pile retaining walls">
+      <div class="photo-caption">
+        <h4>Technical Presentation – Selected Slide</h4>
+        <p>An excerpt from an independently prepared presentation examining the engineering principles and applications of sheet pile retaining walls.</p>
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="NIRAS%202.jpg"
+           alt="Surveyors taking readings at temporary bench marks">
+      <div class="photo-caption">
+        <h4>Topographical Survey – NIRAS Project</h4>
+        <p>Documenting field survey activities, including surveyors taking readings at Temporary Bench Marks (TBMs), during project site visits.</p>
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="DILAPITATED%20SHEET%20PILE%20WALL.jpg"
+           alt="Close-up of an existing sheet pile retaining wall">
+      <div class="photo-caption">
+        <h4>Existing Port Infrastructure – Sheet Pile Wall Condition</h4>
+        <p>Observed and documented the condition of an existing sheet pile retaining wall during a port planning site visit.</p>
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="NIGERDOCK%20EXPERIENCE.jpg"
+           alt="Chinemelum with her supervisor during a NigerDock site visit">
+      <div class="photo-caption">
+        <h4>Port Infrastructure Site Visit – NigerDock</h4>
+        <p>On-site with my supervisor during a professional visit focused on port infrastructure and planning activities.</p>
+      </div>
+    </article>
+
+  </div>
+
   <article class="entry">
     <div class="entry-date">2023</div>
     <div>
@@ -492,7 +620,6 @@ footer {
     </div>
     <span class="section-number">RESEARCH</span>
   </div>
-
   <div class="project-panel">
     <div>
       <p class="eyebrow">Published research · 2025</p>
@@ -522,7 +649,6 @@ footer {
     </div>
     <span class="section-number">LEADERSHIP</span>
   </div>
-
   <article class="entry">
     <div class="entry-date">2026 – Present</div>
     <div>
@@ -531,7 +657,6 @@ footer {
       <p>Supporting alumni engagement, coordination and initiatives connecting graduates and students.</p>
     </div>
   </article>
-
   <article class="entry">
     <div class="entry-date">University years</div>
     <div>
@@ -564,10 +689,10 @@ footer {
   <div class="contact">
     <p class="body-copy">Chinemelum Udemezue<br>Civil Engineer | Energy & Environment</p>
     <div class="contact-links">
-  <a href="https://www.linkedin.com/in/chinemelum-udemezue-752446204/" target="_blank" rel="noopener">LinkedIn ↗</a>
-  <a href="Chinemelum_Udemezue_Resume.pdf" target="_blank" rel="noopener">Download CV ↗</a>
- <a href="mailto:nemelum14.udemezue@gmail.com">Email Me ↗</a>
-</div>
+      <a href="https://www.linkedin.com/in/chinemelum-udemezue-752446204/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="Chinemelum_Udemezue_Resume.pdf" target="_blank" rel="noopener">Download CV ↗</a>
+      <a href="mailto:nemelum14.udemezue@gmail.com">Email Me ↗</a>
+    </div>
   </div>
 </section>
 
