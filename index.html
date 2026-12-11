@@ -223,7 +223,44 @@ main { max-width: 1180px; margin: auto; padding: 0 6%; }
 }
 
 .detail-card p { color: var(--grey); font-size: 13px; }
+.education-feature {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 35px;
+  align-items: center;
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 20px;
+  margin-bottom: 25px;
+}
 
+.education-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 460px;
+  object-fit: contain;
+  background: var(--soft);
+}
+
+.education-feature h3 {
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-size: 29px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.education-feature p {
+  color: var(--grey);
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 760px) {
+  .education-feature {
+    grid-template-columns: 1fr;
+  }
+}
 .entry {
   display: grid;
   grid-template-columns: 180px 1fr;
@@ -471,6 +508,7 @@ footer {
   </div>
 </section>
 
+
 <section class="section" id="education">
   <div class="section-top">
     <div>
@@ -479,24 +517,34 @@ footer {
     </div>
     <span class="section-number">LEARNING</span>
   </div>
-  <div class="detail-grid">
-    <article class="detail-card">
-      <p class="label">2019 – 2024</p>
+
+  <div class="education-feature">
+    <img src="GRADUATION%20PHOTO.JPG"
+         alt="Chinemelum Udemezue in her graduation gown">
+
+    <div>
+      <p class="eyebrow">2019 – 2024 · Covenant University</p>
       <h3>Bachelor of Engineering, Civil Engineering</h3>
-      <p>Covenant University, Nigeria</p>
-      <p><strong>First Class Honours · CGPA 4.75/5.00</strong></p>
+      <p><strong>First Class Honours</strong></p>
+      <p>CGPA: 4.75/5.00</p>
       <p>Graduated among the top 15 students in a class of approximately 90.</p>
-    </article>
+      <p>Covenant University, Nigeria.</p>
+    </div>
+  </div>
+
+  <div class="detail-grid">
     <article class="detail-card">
       <p class="label">Academic recognition</p>
       <h3>Registrar's Letter of Academic Excellence</h3>
       <p>Recognised for outstanding performance in Waste Management Engineering during the 2022/2023 academic session.</p>
     </article>
+
     <article class="detail-card">
       <p class="label">Additional learning</p>
       <h3>Diploma in Leadership Development</h3>
       <p>Covenant University</p>
     </article>
+
     <article class="detail-card">
       <p class="label">Further development</p>
       <h3>Professional training</h3>
