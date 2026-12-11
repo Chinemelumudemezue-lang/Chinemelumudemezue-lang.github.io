@@ -4,149 +4,170 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chinemelum Udemezue | Engineering Portfolio</title>
-<meta name="description" content="The professional portfolio of Chinemelum Udemezue, Civil Engineer with interests in energy, environmental engineering and industrial decarbonisation.">
+<title>Chinemelum Udemezue | Professional Portfolio</title>
+<meta name="description" content="The professional portfolio of Chinemelum Udemezue, showcasing her academic background, engineering experience, environmental research, publications, leadership and professional development.">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500;1,6..96,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --ink: #292929;
-  --grey: #686868;
-  --muted: #898989;
-  --line: #d9d9d6;
-  --paper: #f2f2f0;
+  --background: #101010;
+  --surface: #181818;
+  --surface-light: #202020;
+  --ink: #eeeeeb;
+  --grey: #b0b0aa;
+  --muted: #777772;
+  --line: #353532;
+  --accent: #c5c5bd;
   --white: #ffffff;
-  --soft: #e8e8e5;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 html { scroll-behavior: smooth; }
 
 body {
   font-family: 'DM Sans', sans-serif;
   color: var(--ink);
-  background: var(--paper);
-  line-height: 1.7;
+  background: var(--background);
+  line-height: 1.75;
 }
 
-a { color: inherit; text-decoration: none; }
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
 
 .topbar {
-  max-width: 1180px;
-  margin: auto;
-  padding: 25px 6%;
+  width: 100%;
+  padding: 22px 7%;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 25px;
   border-bottom: 1px solid var(--line);
+  background: rgba(16,16,16,.96);
+  position: relative;
+  z-index: 10;
 }
 
 .brand {
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
-nav { display: flex; gap: 25px; flex-wrap: wrap; }
+nav {
+  display: flex;
+  gap: 23px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
 
 nav a {
-  font-size: 11px;
-  letter-spacing: 1px;
+  font-size: 10px;
+  letter-spacing: 1.2px;
   text-transform: uppercase;
   color: var(--grey);
+  transition: color .2s ease;
 }
 
-nav a:hover { color: var(--ink); }
+nav a:hover { color: var(--white); }
 
-main { max-width: 1180px; margin: auto; padding: 0 6%; }
+main {
+  max-width: 1240px;
+  margin: auto;
+  padding: 0 7%;
+}
 
 .hero {
-  min-height: 570px;
-  padding: 85px 0 75px;
+  min-height: 640px;
+  padding: 90px 0 100px;
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
+  grid-template-columns: 1.15fr .85fr;
   align-items: center;
-  gap: 55px;
-  position: relative;
+  gap: 50px;
 }
 
 .eyebrow {
+  color: var(--muted);
   font-size: 10px;
+  font-weight: 700;
   letter-spacing: 3px;
   text-transform: uppercase;
-  color: var(--muted);
-  font-weight: 700;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 }
 
-.hero h1, .section-heading {
+.hero h1,
+.section-heading,
+.about-note p,
+.education-feature h3,
+.project-panel h3,
+.vision h2,
+.publication-title {
   font-family: 'Bodoni Moda', Georgia, serif;
   font-style: italic;
   font-weight: 500;
-  letter-spacing: -1.5px;
 }
 
 .hero h1 {
-  font-size: clamp(48px, 7vw, 82px);
+  font-size: clamp(48px, 7vw, 86px);
   line-height: 1.08;
-  max-width: 650px;
+  letter-spacing: -2px;
+  max-width: 680px;
 }
 
-.hero h1 span { color: #858581; }
+.hero h1 span { color: #a5a59e; }
+
+.hero-subtitle {
+  font-size: 17px;
+  color: var(--ink);
+  max-width: 540px;
+  margin-top: 23px;
+  line-height: 1.6;
+}
 
 .hero-description {
+  font-size: 13px;
   color: var(--grey);
-  max-width: 510px;
-  font-size: 14px;
-  margin: 28px 0;
-}
-
-.pill {
-  display: inline-block;
-  border: 1px solid #bdbdb8;
-  border-radius: 30px;
-  padding: 8px 15px;
-  font-size: 10px;
-  letter-spacing: 1.3px;
-  text-transform: uppercase;
-  margin: 4px 5px 4px 0;
-  color: var(--grey);
+  max-width: 520px;
+  margin-top: 18px;
 }
 
 .hero-image {
-  min-height: 390px;
-  background: var(--soft);
-  border: 1px solid var(--line);
   display: flex;
   align-items: center;
   justify-content: center;
-  text-align: center;
-  padding: 30px;
-  color: var(--muted);
-  font-size: 12px;
+  min-height: 440px;
   position: relative;
-}
-
-.hero-image::before {
-  content: "";
-  position: absolute;
-  inset: 12px;
-  border: 1px solid #c9c9c5;
-  pointer-events: none;
 }
 
 .hero-image img {
   width: 100%;
-  height: 430px;
+  max-width: 420px;
+  height: 470px;
   object-fit: cover;
+  object-position: center top;
+  -webkit-mask-image: radial-gradient(ellipse 68% 75% at 50% 45%, #000 52%, transparent 100%);
+  mask-image: radial-gradient(ellipse 68% 75% at 50% 45%, #000 52%, transparent 100%);
 }
 
 .section {
   padding: 85px 0;
   border-top: 1px solid var(--line);
+  scroll-margin-top: 25px;
 }
 
 .section-top {
@@ -154,116 +175,131 @@ main { max-width: 1180px; margin: auto; padding: 0 6%; }
   justify-content: space-between;
   align-items: baseline;
   gap: 20px;
-  margin-bottom: 38px;
-}
-
-.section-number {
-  font-size: 10px;
-  color: var(--muted);
-  letter-spacing: 2px;
+  margin-bottom: 40px;
 }
 
 .section-heading {
-  font-size: clamp(37px, 5vw, 55px);
+  font-size: clamp(37px, 5vw, 57px);
   line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.section-number {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
 }
 
 .section-intro {
-  max-width: 650px;
+  max-width: 680px;
   color: var(--grey);
-  font-size: 14px;
-  margin-top: 18px;
+  font-size: 13px;
+  margin-top: 17px;
 }
 
 .about-grid {
   display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
+  grid-template-columns: .8fr 1.2fr;
   gap: 65px;
+  align-items: start;
 }
 
 .about-note {
-  background: var(--soft);
-  padding: 35px;
-  border-left: 2px solid #999995;
+  background: var(--surface);
+  border-left: 2px solid #92928b;
+  padding: 38px;
 }
 
 .about-note p {
-  font-family: 'Bodoni Moda', Georgia, serif;
-  font-size: 25px;
-  font-style: italic;
-  line-height: 1.5;
+  font-size: 27px;
+  line-height: 1.55;
+  color: var(--ink);
 }
 
-.body-copy { color: var(--grey); font-size: 14px; }
-.body-copy p { margin-bottom: 16px; }
+.body-copy {
+  color: var(--grey);
+  font-size: 13px;
+}
+
+.body-copy p { margin-bottom: 17px; }
 
 .detail-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
 .detail-card {
-  background: var(--white);
-  padding: 27px;
+  background: var(--surface);
   border: 1px solid var(--line);
+  padding: 28px;
 }
 
 .detail-card .label {
+  color: var(--muted);
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 2px;
-  color: var(--muted);
   margin-bottom: 12px;
 }
 
 .detail-card h3 {
-  font-size: 17px;
-  margin-bottom: 7px;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 9px;
 }
 
-.detail-card p { color: var(--grey); font-size: 13px; }
+.detail-card p {
+  color: var(--grey);
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
 .education-feature {
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  gap: 35px;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 45px;
   align-items: center;
-  background: var(--white);
+  background: var(--surface);
   border: 1px solid var(--line);
-  padding: 20px;
-  margin-bottom: 25px;
+  padding: 25px;
+  margin-bottom: 22px;
 }
 
 .education-feature img {
   display: block;
   width: 100%;
-  height: auto;
-  max-height: 460px;
+  max-height: 440px;
   object-fit: contain;
-  background: var(--soft);
+  background: var(--surface-light);
 }
 
 .education-feature h3 {
-  font-family: 'Bodoni Moda', Georgia, serif;
-  font-size: 29px;
-  font-weight: 500;
-  margin-bottom: 12px;
+  font-size: 30px;
+  line-height: 1.3;
+  margin-bottom: 15px;
 }
 
 .education-feature p {
   color: var(--grey);
   font-size: 13px;
-  margin-bottom: 12px;
+  margin-bottom: 9px;
 }
 
-@media (max-width: 760px) {
-  .education-feature {
-    grid-template-columns: 1fr;
-  }
+.text-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #888880;
+  color: var(--ink);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
 }
+
 .entry {
   display: grid;
-  grid-template-columns: 180px 1fr;
+  grid-template-columns: 175px 1fr;
   gap: 35px;
   padding: 30px 0;
   border-top: 1px solid var(--line);
@@ -271,54 +307,35 @@ main { max-width: 1180px; margin: auto; padding: 0 6%; }
 
 .entry-date {
   color: var(--muted);
-  font-size: 11px;
-  letter-spacing: 1px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
   text-transform: uppercase;
 }
 
-.entry h3 { font-size: 18px; margin-bottom: 5px; }
+.entry h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
 
 .entry h4 {
+  color: var(--grey);
   font-size: 12px;
   font-weight: 500;
+  margin-bottom: 13px;
+}
+
+.entry p,
+.entry li {
   color: var(--grey);
-  margin-bottom: 12px;
+  font-size: 12px;
 }
 
-.entry p, .entry li { color: var(--grey); font-size: 13px; }
-
-.entry ul { padding-left: 18px; margin-top: 10px; }
-
-.project-panel {
-  background: var(--soft);
-  padding: 35px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 35px;
-  align-items: center;
+.entry ul {
+  padding-left: 18px;
+  margin-top: 12px;
 }
 
-.project-panel h3 {
-  font-family: 'Bodoni Moda', Georgia, serif;
-  font-style: italic;
-  font-size: 29px;
-  font-weight: 500;
-  margin-bottom: 12px;
-}
-
-.project-panel p { color: var(--grey); font-size: 13px; }
-
-.text-link {
-  display: inline-block;
-  margin-top: 18px;
-  border-bottom: 1px solid var(--ink);
-  padding-bottom: 4px;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-
-/* CARES professional experience gallery */
+.entry li { margin-bottom: 7px; }
 
 .gallery-heading {
   margin: 45px 0 22px;
@@ -328,118 +345,215 @@ main { max-width: 1180px; margin: auto; padding: 0 6%; }
 
 .gallery-heading h3 {
   font-family: 'Bodoni Moda', Georgia, serif;
-  font-size: 30px;
+  font-size: 29px;
   font-weight: 500;
   font-style: italic;
-  margin-bottom: 8px;
+  margin-bottom: 7px;
 }
 
 .gallery-heading p {
   color: var(--grey);
-  font-size: 13px;
-  max-width: 620px;
+  font-size: 12px;
+  max-width: 680px;
 }
 
 .photo-gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
+  gap: 22px;
 }
 
 .photo-card {
-  background: var(--white);
+  background: var(--surface);
   border: 1px solid var(--line);
   padding: 12px;
+  min-width: 0;
 }
 
 .photo-card img {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 420px;
+  max-height: 430px;
   object-fit: contain;
-  background: var(--soft);
+  background: #111111;
 }
 
 .photo-caption {
   padding: 17px 8px 10px;
 }
 
-.photo-caption h4 {
-  font-size: 13px;
+.photo-caption h4,
+.photo-caption strong {
+  display: block;
+  color: var(--ink);
+  font-size: 12px;
   font-weight: 700;
   margin-bottom: 6px;
 }
 
 .photo-caption p {
-  font-size: 12px;
   color: var(--grey);
+  font-size: 11px;
   line-height: 1.7;
 }
 
+.project-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 35px;
+  margin-top: 30px;
+}
+
+.project-panel h3 {
+  font-size: 30px;
+  line-height: 1.35;
+  margin-bottom: 17px;
+}
+
+.project-panel p {
+  color: var(--grey);
+  font-size: 12px;
+  margin-bottom: 13px;
+  max-width: 900px;
+}
+
+.project-panel a {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--ink);
+  border-bottom: 1px solid #888880;
+  padding-bottom: 4px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.publication-title {
+  font-size: 27px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
 .vision {
-  background: var(--ink);
-  color: var(--white);
-  padding: 65px;
+  background: #20201e;
+  border: 1px solid #393936;
+  padding: 70px;
   margin: 25px 0 85px;
 }
 
-.vision .eyebrow { color: #bcbcb7; }
+.vision .eyebrow { color: #a6a69e; }
 
 .vision h2 {
-  font-family: 'Bodoni Moda', Georgia, serif;
-  font-style: italic;
-  font-size: clamp(35px, 5vw, 58px);
-  font-weight: 500;
+  font-size: clamp(35px, 5vw, 59px);
   line-height: 1.2;
-  max-width: 800px;
+  max-width: 850px;
   margin-bottom: 22px;
 }
 
-.vision p { color: #c5c5c1; font-size: 14px; max-width: 700px; }
+.vision p {
+  color: #bdbdb6;
+  font-size: 13px;
+  max-width: 760px;
+  margin-bottom: 14px;
+}
 
 .contact {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   gap: 30px;
   flex-wrap: wrap;
-  align-items: center;
 }
 
-.contact-links { display: flex; gap: 20px; flex-wrap: wrap; }
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
 
 .contact-links a {
-  font-size: 12px;
-  border-bottom: 1px solid var(--ink);
+  font-size: 11px;
+  border-bottom: 1px solid #888880;
   padding-bottom: 4px;
 }
 
 footer {
   border-top: 1px solid var(--line);
-  padding: 25px 6%;
+  padding: 27px 6%;
   text-align: center;
   color: var(--muted);
-  font-size: 10px;
-  letter-spacing: 1px;
+  font-size: 9px;
+  letter-spacing: 1.5px;
 }
 
-@media (max-width: 760px) {
-  .topbar { align-items: flex-start; flex-direction: column; gap: 15px; }
-  nav { gap: 13px; }
-  .hero, .about-grid, .project-panel { grid-template-columns: 1fr; }
-  .hero { padding: 60px 0; gap: 30px; }
-  .hero-image { min-height: 300px; }
-  .hero-image img { height: 320px; }
-  .section { padding: 60px 0; }
-  .section-top { align-items: flex-start; flex-direction: column; }
-  .entry { grid-template-columns: 1fr; gap: 10px; }
-  .detail-grid { grid-template-columns: 1fr; }
-  .photo-gallery { grid-template-columns: 1fr; }
- .photo-card img {
-  height: auto;
-  max-height: 520px;
+@media (max-width: 850px) {
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  nav { justify-content: flex-start; }
+
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .about-grid { gap: 30px; }
 }
-  .vision { padding: 35px 25px; margin-bottom: 60px; }
+
+@media (max-width: 650px) {
+  main { padding: 0 6%; }
+
+  .topbar { padding: 20px 6%; }
+
+  nav { gap: 12px 17px; }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 65px 0;
+    gap: 15px;
+  }
+
+  .hero-image { min-height: 280px; }
+
+  .hero-image img {
+    height: 350px;
+    max-width: 340px;
+  }
+
+  .section { padding: 60px 0; }
+
+  .section-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .about-grid,
+  .education-feature,
+  .detail-grid,
+  .photo-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .about-note { padding: 27px; }
+
+  .education-feature { gap: 25px; }
+
+  .entry {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .vision {
+    padding: 38px 27px;
+    margin-bottom: 60px;
+  }
+
+  .project-panel { padding: 25px; }
+
+  .contact { align-items: flex-start; }
 }
 </style>
 </head>
@@ -461,22 +575,31 @@ footer {
 
 <main>
 
+<!-- INTRODUCTION -->
+
 <section class="hero" id="home">
   <div>
-    <p class="eyebrow">Engineering · Environment · Energy</p>
+    <p class="eyebrow">A professional portfolio</p>
     <h1>Chinemelum <span>Udemezue.</span></h1>
-    <p class="hero-description">
-      Civil Engineer with a growing focus on energy and environmental engineering,
-      industrial decarbonisation and sustainable infrastructure.
+
+    <p class="hero-subtitle">
+      My journey in engineering, environmental research and professional development.
     </p>
-    <span class="pill">First Class Honours</span>
-    <span class="pill">Civil Engineering</span>
-    <span class="pill">Energy & Environment</span>
+
+    <p class="hero-description">
+      An overview of my academic foundations, professional experience,
+      research, publications and the direction I am building towards
+      in the energy industry.
+    </p>
   </div>
+
   <div class="hero-image">
-    <img src="Professional%20Headshot%202.jpg" alt="Professional portrait of Chinemelum Udemezue">
+    <img src="Professional%20Headshot%202.jpg"
+         alt="Professional portrait of Chinemelum Udemezue">
   </div>
 </section>
+
+<!-- ABOUT -->
 
 <section class="section" id="about">
   <div class="section-top">
@@ -486,30 +609,49 @@ footer {
     </div>
     <span class="section-number">PROFILE</span>
   </div>
+
   <div class="about-grid">
     <div class="about-note">
-      <p>“I am interested in how engineering can help shape more resilient infrastructure and a more sustainable energy future.”</p>
+      <p>“This experience turned my childhood concerns into a professional purpose.”</p>
     </div>
+
     <div class="body-copy">
       <p>
         I am a Civil Engineering graduate of Covenant University, Nigeria,
         where I graduated with First Class Honours and a CGPA of 4.75/5.00.
+        My interest in engineering developed from growing up in an environment
+        where unreliable electricity, inconsistent access to clean water
+        and poor waste management were part of everyday life.
       </p>
+
       <p>
-        My academic and professional experiences have developed my interests
-        in infrastructure, environmental systems, engineering analysis and
-        project delivery.
+        These experiences shaped my interest in how engineering can address
+        practical environmental and infrastructure challenges. During my
+        undergraduate studies, I explored this interest through research
+        on the impact of industrial effluent on Arobieye Stream, which
+        subsequently contributed to a publication in Scientific African.
       </p>
+
       <p>
-        I am particularly interested in the intersection of energy and the
-        environment, including industrial decarbonisation, carbon management,
-        emissions reduction and sustainable energy development.
+        Professionally, I have gained experience in coastal and port
+        infrastructure consultancy at CARES Group, alongside earlier
+        exposure to foundation engineering and construction at TREVI
+        Foundations. These experiences have strengthened my interest
+        in technical assessment, engineering analysis and project delivery.
+      </p>
+
+      <p>
+        I am now building towards a career at the intersection of energy
+        and environmental engineering, with a particular interest in
+        reducing the environmental impact of existing oil and gas operations.
+        This includes reducing gas flaring and methane emissions, improving
+        energy use and exploring carbon capture where appropriate.
       </p>
     </div>
   </div>
 </section>
 
-
+<!-- EDUCATION -->
 
 <section class="section" id="education">
   <div class="section-top">
@@ -517,12 +659,12 @@ footer {
       <p class="eyebrow">02 / Academic background</p>
       <h2 class="section-heading">Education & recognition.</h2>
     </div>
-    <span class="section-number">LEARNING</span>
+    <span class="section-number">FOUNDATIONS</span>
   </div>
 
   <div class="education-feature">
     <img src="GRADUATION%20PHOTO.JPG"
-         alt="Chinemelum Udemezue in her graduation gown">
+         alt="Chinemelum Udemezue at her graduation">
 
     <div>
       <p class="eyebrow">2019 – 2024 · Covenant University</p>
@@ -535,30 +677,40 @@ footer {
   </div>
 
   <div class="detail-grid">
-
     <article class="detail-card">
       <p class="label">Academic recognition</p>
       <h3>Registrar's Letter of Academic Excellence</h3>
-      <p>Recognised for outstanding performance in Waste Management Engineering during the 2022/2023 academic session.</p>
-      <a class="text-link" href="Registrar_2022-2023.pdf" target="_blank" rel="noopener">View letter (PDF) ↗</a>
+      <p>
+        Recognised for achieving the highest overall performance in
+        Waste Management Engineering during the 2022/2023 academic session,
+        including the highest continuous assessment and examination scores.
+      </p>
+      <a class="text-link" href="Registrar_2022-2023.pdf"
+         target="_blank" rel="noopener">View letter (PDF) ↗</a>
     </article>
 
     <article class="detail-card">
-      <p class="label">Academic qualification</p>
+      <p class="label">Additional qualification</p>
       <h3>Diploma in Leadership Development</h3>
-      <p>Covenant University</p>
-      <a class="text-link" href="Udemezue%20Chinemelum%20Chiagoziem%20DLD%20Certificate.pdf" target="_blank" rel="noopener">View diploma (PDF) ↗</a>
+      <p>Covenant University.</p>
+      <a class="text-link"
+         href="Udemezue%20Chinemelum%20Chiagoziem%20DLD%20Certificate.pdf"
+         target="_blank" rel="noopener">View diploma (PDF) ↗</a>
     </article>
-
   </div>
 </section>
 
+<!-- PROFESSIONAL EXPERIENCE -->
 
 <section class="section" id="experience">
   <div class="section-top">
     <div>
       <p class="eyebrow">03 / Professional experience</p>
       <h2 class="section-heading">Learning through practice.</h2>
+      <p class="section-intro">
+        My professional experience has taken me from foundation construction
+        to consultancy work in coastal and port infrastructure.
+      </p>
     </div>
     <span class="section-number">EXPERIENCE</span>
   </div>
@@ -568,47 +720,61 @@ footer {
     <div>
       <h3>Graduate Engineer Consultant</h3>
       <h4>CARES Group · Lagos, Nigeria</h4>
-      <p>Contributing to coastal and port infrastructure consultancy assignments, with exposure to dredging, surveys and project documentation.</p>
+
+      <p>
+        Working within a coastal and port infrastructure consultancy,
+        contributing to project assignments involving dredging,
+        navigational channel planning, surveys and technical documentation.
+        The role has given me the opportunity to understand how a project
+        develops from a client's requirements into technical drawings,
+        assessments and project deliverables.
+      </p>
+
       <ul>
-        <li>Performed independent Excel-based checks of dredging quantity calculations.</li>
-        <li>Prepared AutoCAD channel alignments and cross-sections for project work.</li>
-        <li>Participated in topographic survey site visits and reporting.</li>
-        <li>Supported technical reports, tender documentation, work programmes and project estimates.</li>
+        <li>
+          Independently carried out Excel-based checks of dredging quantities,
+          comparing calculations against outputs from specialised software.
+        </li>
+        <li>
+          Prepared AutoCAD channel alignments and cross-sections to support
+          navigational channel planning for design vessels.
+        </li>
+        <li>
+          Supported technical reports, tender documentation, work programmes,
+          fee estimates and project presentations.
+        </li>
+        <li>
+          Supervised survey activities during NIRAS project site visits
+          and prepared reports for the first and second visits.
+        </li>
+        <li>
+          Applied relevant technical guidance, including PIANC guidance,
+          in project-related work.
+        </li>
       </ul>
     </div>
   </article>
 
   <div class="gallery-heading">
-    <h3>Selected professional experiences.</h3>
-    <p>A visual record of technical presentations, site visits and exposure to coastal and port infrastructure consultancy.</p>
+    <h3>CARES Group – Selected project experiences.</h3>
+    <p>
+      A visual record of technical presentations, site visits and exposure
+      to coastal and port infrastructure consultancy.
+    </p>
   </div>
 
   <div class="photo-gallery">
 
     <article class="photo-card">
       <img src="CHINEMELUM%20PRESENTING.jpg"
-           alt="Chinemelum delivering a technical presentation on sheet pile retaining walls">
+           alt="Chinemelum delivering a presentation on sheet pile retaining walls">
       <div class="photo-caption">
-        <h4>Technical Presentation: Sheet Pile Retaining Walls</h4>
-        <p>Independently researched, prepared and delivered a technical presentation on sheet pile retaining walls, examining their engineering applications in retaining structures and waterfront infrastructure.</p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="CARES%20SITE%20EXPERIENCE.jpg"
-           alt="Chinemelum during a visit to the Sea Survival Swimming Pool project">
-      <div class="photo-caption">
-        <h4>Site Visit – Sea Survival Swimming Pool Project</h4>
-        <p>On-site during a professional visit to the Sea Survival Swimming Pool project.</p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="SEA%20SURVIVAL%20SITE%20VISIT.JPG"
-           alt="Sea Survival Swimming Pool project site">
-      <div class="photo-caption">
-        <h4>Sea Survival Swimming Pool Project – Site Inspection</h4>
-        <p>Photographic documentation of the project during a professional site visit, where I inspected the site as part of my exposure to project monitoring and valuation activities.</p>
+        <h4>Technical Presentation – Sheet Pile Retaining Walls</h4>
+        <p>
+          Independently researched, prepared and delivered a technical
+          presentation on sheet pile retaining walls as part of my
+          professional development at CARES Group.
+        </p>
       </div>
     </article>
 
@@ -617,7 +783,34 @@ footer {
            alt="Slide from a technical presentation on sheet pile retaining walls">
       <div class="photo-caption">
         <h4>Technical Presentation – Selected Slide</h4>
-        <p>An excerpt from an independently prepared presentation examining the engineering principles and applications of sheet pile retaining walls.</p>
+        <p>
+          An excerpt from my presentation examining the engineering
+          applications of sheet pile retaining walls.
+        </p>
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="CARES%20SITE%20EXPERIENCE.jpg"
+           alt="Chinemelum during a visit to the Sea Survival Swimming Pool project">
+      <div class="photo-caption">
+        <h4>Sea Survival Swimming Pool – Project Visit</h4>
+        <p>
+          Site visit to verify completed works against the contractor's
+          valuation and document the conditions observed on site.
+        </p>
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="SEA%20SURVIVAL%20SITE%20VISIT.JPG"
+           alt="Sea Survival Swimming Pool project site">
+      <div class="photo-caption">
+        <h4>Sea Survival Swimming Pool – Site Documentation</h4>
+        <p>
+          Photograph taken during the site visit to assess completed
+          works and record project conditions.
+        </p>
       </div>
     </article>
 
@@ -626,16 +819,11 @@ footer {
            alt="Surveyors taking readings at temporary bench marks">
       <div class="photo-caption">
         <h4>Topographical Survey – NIRAS Project</h4>
-        <p>Documenting field survey activities, including surveyors taking readings at Temporary Bench Marks (TBMs), during project site visits.</p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="DILAPITATED%20SHEET%20PILE%20WALL.jpg"
-           alt="Close-up of an existing sheet pile retaining wall">
-      <div class="photo-caption">
-        <h4>Existing Port Infrastructure – Sheet Pile Wall Condition</h4>
-        <p>Observed and documented the condition of an existing sheet pile retaining wall during a port planning site visit.</p>
+        <p>
+          Survey activities at Temporary Bench Marks (TBMs). I supervised
+          the survey team during the site visits and prepared reports
+          for both visits.
+        </p>
       </div>
     </article>
 
@@ -643,8 +831,25 @@ footer {
       <img src="NIGERDOCK%20EXPERIENCE.jpg"
            alt="Chinemelum with her supervisor during a NigerDock site visit">
       <div class="photo-caption">
-        <h4>Port Infrastructure Site Visit – NigerDock</h4>
-        <p>On-site with my supervisor during a professional visit focused on port infrastructure and planning activities.</p>
+        <h4>Port Infrastructure Visit – NigerDock</h4>
+        <p>
+          Site visit with my supervisor to observe existing port
+          infrastructure and discuss considerations relating to
+          proposed port development.
+        </p>
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="DILAPITATED%20SHEET%20PILE%20WALL.jpg"
+           alt="Existing deteriorated sheet pile wall">
+      <div class="photo-caption">
+        <h4>Existing Sheet Pile Wall – Site Observation</h4>
+        <p>
+          Photographed an existing deteriorated sheet pile wall
+          during the NigerDock visit, documenting conditions
+          relevant to port planning.
+        </p>
       </div>
     </article>
 
@@ -655,47 +860,81 @@ footer {
     <div>
       <h3>Engineering Intern Trainee</h3>
       <h4>TREVI Foundations</h4>
-      <p>Supported foundation engineering and construction activities on a high-rise building project.</p>
+
+      <p>
+        Gained practical exposure to foundation engineering and
+        construction activities, primarily on the Quantum Luxury
+        Towers project, a 25-storey building, alongside exposure
+        to other project sites.
+      </p>
+
       <ul>
-  <li>Assisted with site reporting and resource scheduling.</li>
-  <li>Participated in pile integrity and pile load testing, taking field readings during the tests.</li>
-  <li>Gained practical exposure to foundation construction, soil testing and site coordination.</li>
-  <li>Contributed to field data collection, with subsequent processing and interpretation undertaken by other members of the engineering team.</li>
-</ul>
+        <li>
+          Participated in pile integrity testing and pile load testing,
+          taking and recording field readings during the tests.
+        </li>
+        <li>
+          Gained exposure to soil investigations, laboratory testing
+          and the recording of test results.
+        </li>
+        <li>
+          Observed laboratory procedures, including sieve analysis,
+          and learned how soil test results inform understanding
+          of ground conditions.
+        </li>
+        <li>
+          Developed an understanding of foundation testing procedures,
+          field measurements and teamwork in construction projects.
+        </li>
+      </ul>
     </div>
   </article>
 
   <div class="gallery-heading">
-    <h3>TREVI Foundations – Selected Site Experiences.</h3>
-    <p>A visual record of hands-on involvement in foundation testing and exposure to construction operations during my engineering internship.</p>
+    <h3>TREVI Foundations – Selected site experiences.</h3>
+    <p>
+      Photographs documenting my involvement in foundation testing
+      and exposure to construction operations during my internship.
+    </p>
   </div>
 
   <div class="photo-gallery">
 
     <article class="photo-card">
       <img src="PILE%20INTEGRITY%20TEST.jpg"
-           alt="Chinemelum participating in pile integrity testing">
+           alt="Pile integrity testing activity">
       <div class="photo-caption">
         <h4>Pile Integrity Testing</h4>
-        <p>Participated in pile integrity testing activities, taking field readings as part of the assessment of installed foundation piles.</p>
+        <p>
+          Participated from the initial setup through testing,
+          taking and recording field readings.
+        </p>
       </div>
     </article>
 
     <article class="photo-card">
       <img src="PILE%20INTEGRITY%20TEST%202.jpg"
-           alt="Chinemelum taking readings during pile integrity testing">
+           alt="Pile integrity testing field activity">
       <div class="photo-caption">
         <h4>Pile Integrity Testing – Field Activity</h4>
-        <p>Hands-on involvement in pile integrity testing, including field measurements and data collection during the testing process.</p>
+        <p>
+          Involved in the testing process, with responsibility
+          for taking and recording field readings.
+        </p>
       </div>
     </article>
 
     <article class="photo-card">
       <img src="PILE%20LOAD%20TEST.jpg"
-           alt="Chinemelum participating in pile load testing">
+           alt="Pile load testing activity">
       <div class="photo-caption">
         <h4>Pile Load Testing</h4>
-        <p>Participated in pile load testing and took field readings during the assessment of pile response under applied loads. Subsequent data processing and interpretation were undertaken by other members of the engineering team.</p>
+        <p>
+          Participated from setup through testing and took and
+          recorded field readings. Subsequent processing and
+          interpretation were undertaken by other members
+          of the engineering team.
+        </p>
       </div>
     </article>
 
@@ -704,37 +943,63 @@ footer {
            alt="Completed bored pile at a construction site">
       <div class="photo-caption">
         <h4>Completed Bored Pile</h4>
-        <p>Photographic documentation of a completed bored pile, illustrating foundation construction activities encountered during my internship.</p>
+        <p>
+          Photographic documentation of a completed bored pile,
+          illustrating foundation construction activities
+          encountered during my internship.
+        </p>
       </div>
     </article>
 
-   </div>
+    <article class="photo-card">
+      <img src="SHEET%20PILING%20OPERATIONS.jpg"
+           alt="Sheet piling operations at a construction site">
+      <div class="photo-caption">
+        <h4>Sheet Piling Operations</h4>
+        <p>
+          Construction activity observed during my exposure
+          to foundation and ground-support works.
+        </p>
+      </div>
+    </article>
 
+  </div>
 </section>
 
+<!-- RESEARCH AND PUBLICATIONS -->
+
 <section class="section" id="research">
-  <div class="section-heading">
-    <span class="eyebrow">04 / Research & Publications</span>
-    <h2>Research, <em>evidence</em> & professional writing.</h2>
+  <div class="section-top">
+    <div>
+      <p class="eyebrow">04 / Research & publications</p>
+      <h2 class="section-heading">Research, evidence & writing.</h2>
+      <p class="section-intro">
+        My research and writing experiences reflect an interest
+        in environmental assessment, infrastructure and the
+        relationship between engineering and society.
+      </p>
+    </div>
+    <span class="section-number">RESEARCH</span>
   </div>
 
-  <!-- UNDERGRADUATE RESEARCH -->
   <div class="project-panel">
-    <span class="eyebrow">UNDERGRADUATE RESEARCH</span>
+    <p class="eyebrow">UNDERGRADUATE RESEARCH</p>
+
     <h3>Assessment of Industrial Effluent Impacts on Arobieye Stream</h3>
 
     <p>
       My undergraduate research investigated the impact of industrial
       effluent on the water quality of Arobieye Stream. The study involved
-      field investigations and the assessment of selected water quality
-      indicators, including chemical oxygen demand, phosphate, cadmium
-      and microbiological parameters.
+      field sampling, statistical analysis and the assessment of selected
+      water quality indicators, including chemical oxygen demand (COD),
+      phosphate, cadmium and microbiological parameters.
     </p>
 
     <p>
-      The research examined the implications of industrial discharge
-      for receiving water environments and strengthened my interest
-      in environmental assessment and pollution management.
+      The findings identified elevated levels of selected chemical
+      indicators and high levels of total coliform and E. coli in
+      the samples examined. The research strengthened my interest
+      in environmental assessment, water quality and pollution management.
     </p>
 
     <p>
@@ -744,18 +1009,18 @@ footer {
 
     <p>
       <strong>Authorship:</strong> Co-author, alongside my research
-      supervisor and another contributor.
+      supervisor and another contributor. The publication developed
+      from my undergraduate research project.
     </p>
 
     <a href="https://doi.org/10.1016/j.sciaf.2025.e02781"
        target="_blank" rel="noopener noreferrer">
-      View published research →
+      View published research ↗
     </a>
   </div>
 
-  <!-- UNDERGRADUATE RESEARCH PHOTO GALLERY -->
   <div class="gallery-heading">
-    <span>FIELDWORK & RESEARCH</span>
+    <h3>Undergraduate research – Fieldwork & documentation.</h3>
     <p>
       Selected photographs documenting the field investigation,
       sample collection and presentation of my undergraduate research.
@@ -766,12 +1031,12 @@ footer {
 
     <figure class="photo-card">
       <img src="CHINEMELUM%20ON%20RESEARCH%20SITE.jpg"
-           alt="Fieldwork at Arobieye Stream">
+           alt="Chinemelum at the Arobieye Stream research site">
       <figcaption class="photo-caption">
         <strong>Field Research – Arobieye Stream</strong>
         <p>
           At the study site during fieldwork for my undergraduate
-          research on industrial effluent impacts on Arobieye Stream.
+          research on industrial effluent impacts.
         </p>
       </figcaption>
     </figure>
@@ -783,49 +1048,50 @@ footer {
         <strong>Arobieye Stream – Study Site</strong>
         <p>
           Photographic documentation of the stream investigated
-          as part of the study.
+          as part of the research.
         </p>
       </figcaption>
     </figure>
 
     <figure class="photo-card">
       <img src="COLLECTED%20SAMPLES.jpg"
-           alt="Samples collected during fieldwork">
+           alt="Water samples collected during fieldwork">
       <figcaption class="photo-caption">
         <strong>Water Sample Collection</strong>
         <p>
-          Samples collected during the field investigation for
-          subsequent assessment of selected water quality indicators.
+          Samples collected during fieldwork for subsequent
+          assessment of selected water quality indicators.
         </p>
       </figcaption>
     </figure>
 
     <figure class="photo-card">
       <img src="TAKING%20MEASUREMENTS.jpg"
-           alt="Field measurements during research">
+           alt="Taking field measurements during research">
       <figcaption class="photo-caption">
         <strong>Field Measurements</strong>
         <p>
-          Recording measurements during the study's site investigation.
+          Recording measurements during the study's
+          site investigation.
         </p>
       </figcaption>
     </figure>
 
     <figure class="photo-card">
       <img src="GOOGLE%20EARTH%20LOCATION%20OF%20PROJECT%20SITE.jpg"
-           alt="Google Earth view of the research location">
+           alt="Google Earth view of the Arobieye Stream research location">
       <figcaption class="photo-caption">
         <strong>Study Area Location</strong>
         <p>
-          Google Earth view showing the location of the
-          Arobieye Stream study area.
+          Google Earth view showing the location
+          of the Arobieye Stream study area.
         </p>
       </figcaption>
     </figure>
 
     <figure class="photo-card">
       <img src="DEFENSE%20PICTURE%20WITH%20PRINTED%20COPY%20OF%20RESERACH%20WORK.jpg"
-           alt="Undergraduate research defence">
+           alt="Chinemelum during her undergraduate research defence">
       <figcaption class="photo-caption">
         <strong>Undergraduate Research Defence</strong>
         <p>
@@ -837,24 +1103,23 @@ footer {
 
   </div>
 
-  <!-- PROFESSIONAL PUBLICATION -->
   <div class="gallery-heading">
-    <span>PROFESSIONAL PUBLICATION</span>
+    <h3>Professional publication.</h3>
     <p>
-      Professional writing emerging from my experience in
-      coastal and port infrastructure consulting.
+      Professional writing developed from my experience in
+      coastal and port infrastructure consultancy.
     </p>
   </div>
 
   <div class="detail-card">
-    <span class="eyebrow">CARES GROUP | ACEN</span>
+    <p class="eyebrow">CARES GROUP · ACEN</p>
 
-    <h3>
+    <h3 class="publication-title">
       Port Development and Its Impact on Nigeria's Transportation System
     </h3>
 
     <p>
-      <em>The Consulting Engineer (TCE)</em> |
+      <em>The Consulting Engineer</em> |
       May – August 2026 Edition
     </p>
 
@@ -870,182 +1135,196 @@ footer {
       Association of Consulting Engineers Nigeria (ACEN)
     </p>
 
-    <p><strong>Authorship:</strong> Main author</p>
+    <p><strong>Authorship:</strong> Main author.</p>
   </div>
 
-<div class="gallery-heading">
-  <span>PUBLICATION EVIDENCE</span>
-  <p>
-    The published article featured in the May–August 2026
-    edition of The Consulting Engineer.
-  </p>
-</div>
-
-<div class="photo-gallery">
-
-  <figure class="photo-card">
-    <img src="ACEN%20COVER%20PAGE.jpg"
-         alt="Cover of The Consulting Engineer, May–August 2026 edition">
-    <figcaption class="photo-caption">
-      <strong>Magazine Cover – The Consulting Engineer</strong>
-      <p>
-        May–August 2026 edition of the professional magazine
-        of the Association of Consulting Engineers Nigeria.
-      </p>
-    </figcaption>
-  </figure>
-
-  <figure class="photo-card">
-    <img src="ACEN%20FIRST%20PAGE.jpg"
-         alt="First page of my published article in The Consulting Engineer">
-    <figcaption class="photo-caption">
-      <strong>Published Article</strong>
-      <p>
-        Opening page of my article, “Port Development and Its
-        Impact on Nigeria's Transportation System,” published
-        in The Consulting Engineer.
-      </p>
-    </figcaption>
-  </figure>
-
-</div>
-
-</section> 
-
-  
-<section class="section" id="certifications">
-  <div class="section-heading">
-    <span class="eyebrow">05 / Certifications & Professional Development</span>
-    <h2>Professional learning & <em>development.</em></h2>
+  <div class="gallery-heading">
+    <h3>Publication evidence.</h3>
+    <p>
+      The published article featured in the May–August 2026
+      edition of The Consulting Engineer.
+    </p>
   </div>
 
-  <div class="detail-grid">
+  <div class="photo-gallery">
 
-    <div class="detail-card">
-      <span class="eyebrow">HEALTH, SAFETY & ENVIRONMENT</span>
-      <h3>HSE Levels 1 & 2</h3>
-      <p>Professional training in Health, Safety and Environment.</p>
-      <p><strong>Issuing organisation:</strong> PSMI</p>
-      <a href="Chinemelum_Udemezue_PSMI_HSE%201%20%26%202.pdf"
-         target="_blank" rel="noopener noreferrer">
-        View certificate →
-      </a>
-    </div>
+    <figure class="photo-card">
+      <img src="ACEN%20COVER%20PAGE.jpg"
+           alt="Cover of The Consulting Engineer, May–August 2026 edition">
+      <figcaption class="photo-caption">
+        <strong>Magazine Cover – The Consulting Engineer</strong>
+        <p>
+          May–August 2026 edition of the professional magazine
+          of the Association of Consulting Engineers Nigeria.
+        </p>
+      </figcaption>
+    </figure>
 
-    <div class="detail-card">
-      <span class="eyebrow">HEALTH, SAFETY & ENVIRONMENT</span>
-      <h3>HSE Level 3</h3>
-      <p>Advanced level of Health, Safety and Environment training.</p>
-      <p><strong>Issuing organisation:</strong> PSMI</p>
-      <a href="Chinemelum_Udemezue_PSMI_HSE%203.pdf"
-         target="_blank" rel="noopener noreferrer">
-        View certificate →
-      </a>
-    </div>
-
-    <div class="detail-card">
-      <span class="eyebrow">PROJECT MANAGEMENT</span>
-      <h3>Project Management</h3>
-      <p>Professional training in project management.</p>
-      <p><strong>Issuing organisation:</strong> PSMI</p>
-      <a href="Chinemelum_Udemezue_PSMI_Project%20Management.pdf"
-         target="_blank" rel="noopener noreferrer">
-        View certificate →
-      </a>
-    </div>
-
-    <div class="detail-card">
-      <span class="eyebrow">CLIMATE & ENVIRONMENT</span>
-      <h3>Climate Change and Health</h3>
-      <p>Professional learning exploring the relationship between climate change and human health.</p>
-      <p><strong>Issuing organisation:</strong> World Bank</p>
-      <a href="Chinemelum_Udemezue_Climate_Change_and_Health.pdf"
-         target="_blank" rel="noopener noreferrer">
-        View certificate →
-      </a>
-    </div>
+    <figure class="photo-card">
+      <img src="ACEN%20FIRST%20PAGE.jpg"
+           alt="First page of Chinemelum's published article">
+      <figcaption class="photo-caption">
+        <strong>Published Article</strong>
+        <p>
+          Opening page of my article, “Port Development and Its
+          Impact on Nigeria's Transportation System.”
+        </p>
+      </figcaption>
+    </figure>
 
   </div>
 </section>
 
-<section class="section" id="leadership">
-  <div class="section-heading">
-    <span class="eyebrow">06 / Leadership & Service</span>
-    <h2>Leadership, <em>mentorship</em> & community.</h2>
+<!-- CERTIFICATIONS -->
+
+<section class="section" id="certifications">
+  <div class="section-top">
+    <div>
+      <p class="eyebrow">05 / Certifications & professional development</p>
+      <h2 class="section-heading">Professional learning.</h2>
+    </div>
+    <span class="section-number">DEVELOPMENT</span>
   </div>
 
   <div class="detail-grid">
 
-    <div class="detail-card">
-      <span class="eyebrow">ALUMNI LEADERSHIP</span>
-      <h3>General Secretary & Event Coordinator</h3>
-      <p>Covenant University Civil Engineering Alumni Association (CUCEA) | 2026–Present</p>
+    <article class="detail-card">
+      <p class="label">Health, Safety & Environment</p>
+      <h3>HSE Levels 1 & 2</h3>
+      <p>Professional training in Health, Safety and Environment.</p>
+      <p><strong>Issuing organisation:</strong> PSMI</p>
+      <a class="text-link"
+         href="Chinemelum_Udemezue_PSMI_HSE%201%20%26%202.pdf"
+         target="_blank" rel="noopener">View certificate ↗</a>
+    </article>
+
+    <article class="detail-card">
+      <p class="label">Health, Safety & Environment</p>
+      <h3>HSE Level 3</h3>
+      <p>Further training in Health, Safety and Environment.</p>
+      <p><strong>Issuing organisation:</strong> PSMI</p>
+      <a class="text-link"
+         href="Chinemelum_Udemezue_PSMI_HSE%203.pdf"
+         target="_blank" rel="noopener">View certificate ↗</a>
+    </article>
+
+    <article class="detail-card">
+      <p class="label">Project Management</p>
+      <h3>Project Management</h3>
+      <p>Professional training in project management.</p>
+      <p><strong>Issuing organisation:</strong> PSMI</p>
+      <a class="text-link"
+         href="Chinemelum_Udemezue_PSMI_Project%20Management.pdf"
+         target="_blank" rel="noopener">View certificate ↗</a>
+    </article>
+
+    <article class="detail-card">
+      <p class="label">Climate & Environment</p>
+      <h3>Climate Change and Health</h3>
       <p>
-        Serving on an eight-member executive team, contributing
-        to alumni engagement, coordination and association activities.
-        Involved in organising the SIWES Townhall and coordinating
-        Convocation Awards fundraising initiatives.
+        Professional learning exploring the relationship
+        between climate change and human health.
+      </p>
+      <p><strong>Issuing organisation:</strong> World Bank</p>
+      <a class="text-link"
+         href="Chinemelum_Udemezue_Climate_Change_and_Health.pdf"
+         target="_blank" rel="noopener">View certificate ↗</a>
+    </article>
+
+  </div>
+</section>
+
+<!-- LEADERSHIP AND COMMUNITY -->
+
+<section class="section" id="leadership">
+  <div class="section-top">
+    <div>
+      <p class="eyebrow">06 / Leadership & community engagement</p>
+      <h2 class="section-heading">Leadership, mentorship & service.</h2>
+      <p class="section-intro">
+        Experiences in student leadership, academic support,
+        alumni engagement and community volunteering.
       </p>
     </div>
+    <span class="section-number">SERVICE</span>
+  </div>
 
-    <div class="detail-card">
-      <span class="eyebrow">STUDENT LEADERSHIP</span>
+  <div class="detail-grid">
+
+    <article class="detail-card">
+      <p class="label">Alumni leadership</p>
+      <h3>General Secretary & Event Coordinator</h3>
+      <p>
+        Covenant University Civil Engineering Alumni Association
+        (CUCEA) | 2026–Present
+      </p>
+      <p>
+        Serving on an eight-member executive team, contributing
+        to alumni engagement and association activities. Involved
+        in organising the SIWES Townhall and coordinating
+        Convocation Awards fundraising initiatives for the
+        2024/2025 and 2025/2026 sessions.
+      </p>
+    </article>
+
+    <article class="detail-card">
+      <p class="label">Student leadership</p>
       <h3>Communion Unit Executive</h3>
       <p>Covenant University | 2021–2022</p>
       <p>
         Served as a member of the Communion Unit executive team,
-        contributing to student leadership and service within
-        the university community.
+        contributing to student leadership and service
+        within the university community.
       </p>
-    </div>
+    </article>
 
-    <div class="detail-card">
-      <span class="eyebrow">ACADEMIC MENTORSHIP</span>
+    <article class="detail-card">
+      <p class="label">Academic mentorship</p>
       <h3>Peer Tutoring & Academic Support</h3>
       <p>Covenant University</p>
       <p>
         Supported fellow Civil Engineering students through
-        peer learning, tutorials and academic guidance across
-        undergraduate levels.
+        peer learning, tutorials and academic guidance
+        across undergraduate levels.
       </p>
-    </div>
+    </article>
 
-    <div class="detail-card">
-      <span class="eyebrow">COMMUNITY SERVICE</span>
+    <article class="detail-card">
+      <p class="label">Community service</p>
       <h3>NYSC Medical Outreach</h3>
       <p>Obalende, Lagos</p>
       <p>
         Participated in a community medical outreach initiative
         during the National Youth Service Corps programme.
       </p>
-    </div>
+    </article>
 
-    <div class="detail-card">
-      <span class="eyebrow">COMMUNITY OUTREACH</span>
+    <article class="detail-card">
+      <p class="label">Community outreach</p>
       <h3>NYSC NAPTIP Outreach</h3>
       <p>National Youth Service Corps</p>
       <p>
         Participated in a community outreach activity
-        associated with the National Agency for the Prohibition
-        of Trafficking in Persons (NAPTIP).
+        associated with the National Agency for the
+        Prohibition of Trafficking in Persons (NAPTIP).
       </p>
-    </div>
+    </article>
 
-    <div class="detail-card">
-      <span class="eyebrow">INDEPENDENT VOLUNTEERING</span>
+    <article class="detail-card">
+      <p class="label">Independent volunteering</p>
       <h3>Business Development Support</h3>
       <p>TOCNOC</p>
       <p>
         Volunteered in a business development capacity,
         supporting customer engagement and helping a client
-        identify a suitable product to improve maize yield.
+        identify a suitable product intended to improve maize yield.
       </p>
-    </div>
+    </article>
 
   </div>
 
   <div class="gallery-heading">
-    <span>LEADERSHIP & COMMUNITY ENGAGEMENT</span>
+    <h3>Leadership & community engagement.</h3>
     <p>
       Selected photographs documenting alumni leadership,
       student service, academic mentorship and community involvement.
@@ -1056,12 +1335,12 @@ footer {
 
     <figure class="photo-card">
       <img src="CUCEA%20YEAR%20IN%20A%20PICTURE.jpg"
-           alt="Covenant University Civil Engineering Alumni Association first-year activities">
+           alt="Covenant University Civil Engineering Alumni Association activities">
       <figcaption class="photo-caption">
         <strong>CUCEA – A Year in Review</strong>
         <p>
           Highlights of activities and initiatives undertaken
-          during the association's first year of establishment.
+          during the association's first year.
         </p>
       </figcaption>
     </figure>
@@ -1084,8 +1363,8 @@ footer {
       <figcaption class="photo-caption">
         <strong>Peer Tutoring & Mentorship</strong>
         <p>
-          Facilitating academic support through a peer tutorial
-          session for fellow students.
+          Supporting academic learning through a peer
+          tutorial session for fellow students.
         </p>
       </figcaption>
     </figure>
@@ -1103,13 +1382,25 @@ footer {
     </figure>
 
     <figure class="photo-card">
+      <img src="NYSC%20NAPTIP%20OUTREACH%20NOT%20SO%20VISIBLE%20IN%20THIS%20PIC.jpg"
+           alt="NYSC NAPTIP community outreach">
+      <figcaption class="photo-caption">
+        <strong>NYSC – NAPTIP Outreach</strong>
+        <p>
+          Participation in a community outreach activity
+          during my National Youth Service Corps programme.
+        </p>
+      </figcaption>
+    </figure>
+
+    <figure class="photo-card">
       <img src="VOLUNTEERING%20AT%20TOCNOC%20HELPING%20A%20CLIENT%20RECOMMEND%20A%20PRODUCT%20FOR%20MORE%20MAIZE%20YIELD.JPG"
-           alt="Voluntary business development support at TOCNOC">
+           alt="Independent volunteering at TOCNOC">
       <figcaption class="photo-caption">
         <strong>Independent Volunteering – TOCNOC</strong>
         <p>
           Supporting a client with product recommendations
-          aimed at improving maize yield.
+          intended to improve maize yield.
         </p>
       </figcaption>
     </figure>
@@ -1117,32 +1408,63 @@ footer {
   </div>
 </section>
 
-
+<!-- FUTURE DIRECTION -->
 
 <section class="vision">
   <p class="eyebrow">07 / Looking ahead</p>
-  <h2>Engineering a more sustainable energy future.</h2>
+
+  <h2>Building towards a more sustainable energy future.</h2>
+
   <p>
-    I aspire to contribute to the energy industry through practical engineering
-    solutions that support industrial decarbonisation, responsible resource
-    development and emissions reduction. My developing interests include
-    carbon capture, utilisation and storage, methane mitigation and energy efficiency.
+    Over the next five to ten years, I aim to become an energy and
+    environmental engineering specialist working within the oil
+    and gas industry.
+  </p>
+
+  <p>
+    I want to contribute to practical projects that reduce the
+    environmental impact of existing operations, particularly
+    by cutting gas flaring, identifying and reducing methane leaks,
+    improving how facilities use energy and assessing where
+    carbon capture can be applied effectively.
+  </p>
+
+  <p>
+    My goal is to build strong technical experience through
+    engineering assessments and project delivery, deepen my
+    understanding of energy systems and industrial processes,
+    and progressively take on responsibility for leading projects
+    that deliver meaningful environmental and operational improvements.
   </p>
 </section>
+
+<!-- CONTACT -->
 
 <section class="section" id="contact">
   <div class="section-top">
     <div>
       <p class="eyebrow">08 / Get in touch</p>
       <h2 class="section-heading">Let's connect.</h2>
-      <p class="section-intro">For professional opportunities, collaboration and conversations around engineering, energy and the environment.</p>
+      <p class="section-intro">
+        For professional opportunities, collaboration and conversations
+        around engineering, energy and the environment.
+      </p>
     </div>
   </div>
+
   <div class="contact">
-    <p class="body-copy">Chinemelum Udemezue<br>Civil Engineer | Energy & Environment</p>
+    <p class="body-copy">
+      Chinemelum Udemezue<br>
+      Civil Engineer
+    </p>
+
     <div class="contact-links">
-      <a href="https://www.linkedin.com/in/chinemelum-udemezue-752446204/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="Chinemelum_Udemezue_Resume.pdf" target="_blank" rel="noopener">Download CV ↗</a>
+      <a href="https://www.linkedin.com/in/chinemelum-udemezue-752446204/"
+         target="_blank" rel="noopener">LinkedIn ↗</a>
+
+      <a href="Chinemelum_Udemezue_Resume.pdf"
+         target="_blank" rel="noopener">View CV ↗</a>
+
       <a href="mailto:nemelum14.udemezue@gmail.com">Email Me ↗</a>
     </div>
   </div>
@@ -1151,7 +1473,7 @@ footer {
 </main>
 
 <footer>
-  © 2026 CHINEMELUM UDEMEZUE · ENGINEERING PORTFOLIO
+  © 2026 CHINEMELUM UDEMEZUE · PROFESSIONAL PORTFOLIO
 </footer>
 
 </body>
