@@ -1,18 +1,19 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chinemelum Udemezue | Professional Portfolio</title>
-<meta name="description" content="The professional portfolio of Chinemelum Udemezue, showcasing her academic background, engineering experience, environmental research, publications, leadership and professional development.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500;1,6..96,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-:root {
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Professional Portfolio | Chinemelum Udemezue
+  </title>
+  <meta content="Professional portfolio of Chinemelum Udemezue." name="description"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500;1,6..96,600&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   :root {
   --background: #101010;
   --surface: #181818;
   --surface-light: #222220;
@@ -150,6 +151,7 @@ main {
   margin-top: 30px;
 }
 
+ 
 .hero-button {
   display: inline-block;
   padding: 11px 19px;
@@ -469,6 +471,7 @@ main {
   border-bottom: 1px solid #888880;
   padding-bottom: 4px;
   font-size: 10px;
+
   letter-spacing: 1px;
   text-transform: uppercase;
 }
@@ -620,938 +623,721 @@ footer {
     padding: 38px 27px;
     margin-bottom: 60px;
   }
-
-  .project-panel {
-    padding: 25px;
-  }
-
-  .contact {
-    align-items: flex-start;
-  }
 }
+
+ 
+/* Portfolio refresh */
+.topbar { position: sticky; top: 0; backdrop-filter: blur(12px); }
+.section-intro { line-height: 1.8; }
+.entry-content { min-width: 0; }
+.preview-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:24px; }
+.preview-card { background:var(--surface); border:1px solid var(--line); padding:10px; min-width:0; }
+.preview-card img { width:100%; height:210px; display:block; object-fit:cover; background:#111; }
+.preview-card p { color:var(--grey); font-size:11px; line-height:1.6; padding:12px 4px 4px; }
+.gallery-cta { margin-top:22px; }
+.gallery-cta .text-link { margin-top:0; }
+.copy-list { padding-left:18px; margin:12px 0 0; }
+.copy-list li { color:var(--grey); font-size:12px; margin-bottom:8px; }
+.cert-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.gallery-intro { max-width:760px; color:var(--grey); font-size:13px; margin:18px 0 35px; }
+.back-link { display:inline-block; margin:22px 0 0; color:var(--ink); border-bottom:1px solid #888880; padding-bottom:4px; font-size:10px; letter-spacing:1.2px; text-transform:uppercase; }
+.page-heading { padding:75px 0 35px; }
+.page-heading h1 { font-family:'Bodoni Moda',Georgia,serif; font-style:italic; font-size:clamp(42px,6vw,72px); font-weight:500; line-height:1.15; }
+.page-heading p { color:var(--grey); font-size:13px; max-width:700px; margin-top:18px; }
+.gallery-section { padding:35px 0 75px; border-top:1px solid var(--line); }
+.gallery-section h2 { font-family:'Bodoni Moda',Georgia,serif; font-size:34px; font-weight:500; font-style:italic; margin-bottom:22px; }
+.gallery-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.gallery-grid .photo-card img { max-height:520px; }
+.vision { background:#20201e; }
+@media(max-width:850px){.preview-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:650px){.preview-grid,.cert-grid,.gallery-grid{grid-template-columns:1fr}.preview-card img{height:230px}.topbar{position:relative}}
+
 </style>
 </head>
-
 <body>
-
-<header class="topbar">
-  <a class="brand" href="#home">CU. / Portfolio</a>
-
-  <nav>
+  <header class="topbar">
+   <a class="brand" href="#home">
+    CU. / Portfolio
+   </a>
+   <nav>
     <a href="#about">About</a>
     <a href="#education">Education</a>
     <a href="#experience">Experience</a>
     <a href="#research">Research</a>
     <a href="#certifications">Development</a>
     <a href="#leadership">Leadership</a>
+    <a href="#looking-ahead">Looking Ahead</a>
     <a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<main>
-
-<!-- HERO -->
-
-<section class="hero" id="home">
-  <div>
-    <p class="eyebrow">A professional portfolio</p>
-
-    <h1>Chinemelum <span>Udemezue.</span></h1>
-
-    <p class="hero-subtitle">
-      My journey in engineering, environmental research and professional development.
-    </p>
-
-    <p class="hero-description">
-      An overview of my academic foundations, professional experience,
-      research, publications and the direction I am building towards
-      in the energy industry.
-    </p>
-
-    <div class="hero-actions">
-      <a class="hero-button primary" href="#experience">Explore my experience</a>
-      <a class="hero-button" href="Chinemelum_Udemezue_Resume.pdf" target="_blank" rel="noopener">View CV</a>
-    </div>
-  </div>
-
-  <div class="hero-image">
-    <img src="Professional%20Headshot%202.jpg"
-         alt="Professional portrait of Chinemelum Udemezue">
-  </div>
-</section>
-
-<!-- ABOUT -->
-
-<section class="section" id="about">
-  <div class="section-top">
+   </nav>
+  </header>
+  <main>
+   <section class="hero" id="home">
     <div>
+     <p class="eyebrow">A professional portfolio</p>
+     <h1>
+      Chinemelum
+      <span>Udemezue.</span>
+     </h1>
+     <p class="hero-subtitle">
+      My journey in engineering, environmental research and professional development.
+     </p>
+     <p class="hero-description">
+      An overview of my academic foundations, professional experience, research, publications and the direction I am building towards in the energy industry.
+     </p>
+     <div class="hero-actions">
+      <a class="hero-button primary" href="#experience">
+       Explore my experience
+      </a>
+      <a class="hero-button" href="Chinemelum_Udemezue_Resume.pdf" rel="noopener" target="_blank">
+       View CV
+      </a>
+     </div>
+    </div>
+    <div class="hero-image">
+     <img alt="Professional portrait of Chinemelum Udemezue" src="Professional%20Headshot%202.jpg"/>
+    </div>
+   </section>
+   <section class="section" id="about">
+    <div class="section-top">
+     <div>
       <p class="eyebrow">01 / Introduction</p>
       <h2 class="section-heading">A little about me.</h2>
+     </div>
+     <span class="section-number">PROFILE</span>
     </div>
-    <span class="section-number">PROFILE</span>
-  </div>
-
-  <div class="about-grid">
-    <div class="about-note">
-      <p>“This experience turned my childhood concerns into a professional purpose.”</p>
+    <div class="about-grid">
+     <div class="about-note">
+      <p>
+       &ldquo;My interest in engineering grew from the conditions I saw around me.&rdquo;
+      </p>
+     </div>
+     <div class="body-copy">
+      <p>
+       My decision to study engineering was influenced by the environmental conditions I experienced growing up: unstable electricity, inconsistent access to clean water and poor waste management. Seeing how these problems affected everyday life made me interested in finding practical solutions to address them.
+      </p>
+      <p>
+       This interest led me to study Civil Engineering at Covenant University. Although I spent the first three years of my degree without a clearly defined area of specialisation, by my fourth year, I had become certain that I wanted to pursue environmental engineering. My final-year research investigated the impact of industrial effluents on Arobieye Stream in Ota, Nigeria. The research was subsequently published in
+       <em>Scientific African</em>, with me as a co-author. This experience strengthened my interest in understanding environmental challenges through engineering and finding practical ways to address them.
+      </p>
+      <p>
+       I now aim to build a career in the oil and gas industry, focusing on reducing the environmental impact of existing operations. I am particularly interested in reducing gas flaring and methane emissions, improving energy efficiency and exploring carbon capture technologies. I have secured admission to the University of Calgary to pursue a Master of Engineering in Chemical and Petroleum Engineering, specialising in Energy and Environment. I am confident that this programme will help me develop the knowledge and skills needed to contribute to making industrial operations more efficient and environmentally responsible.
+      </p>
+     </div>
     </div>
-
-    <div class="body-copy">
-      <p>
-        I am a Civil Engineering graduate of Covenant University, Nigeria,
-        where I graduated with First Class Honours and a CGPA of 4.75/5.00.
-      </p>
-
-      <p>
-        My decision to study engineering was influenced by the environmental
-        conditions I experienced growing up: unstable electricity,
-        inconsistent access to clean water and poor waste management.
-        These problems affected everyday life made me interested 
-        in providing solutions to address these conditions.
-      </p>
-
-      <p>
-        This interest became more focused during my undergraduate research
-        on industrial effluent and the water quality of Arobieye Stream in Ogun, Nigeria.
-        It has continued to develop through my work in engineering consultancy,
-        where I have gained practical experience working on coastal and port infrastructure projects
-        and learned how engineering decisions are made in real life situations.
-      </p>
-
-      <p>
-        I am now working towards building a career in the oil and gas industry,
-        with a goal to find better ways of carrying out operations while reducing 
-        their impact on the environment. I am particularly interested in exploring
-        ways to reduce gas flaring and methane leaks, use energy more efficiently
-        and make better use of technologies such as carbon capture.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- EDUCATION -->
-
-<section class="section" id="education">
-  <div class="section-top">
-    <div>
+   </section>
+   <section class="section" id="education">
+    <div class="section-top">
+     <div>
       <p class="eyebrow">02 / Academic background</p>
-      <h2 class="section-heading">Education & <em>recognition.</em></h2>
+      <h2 class="section-heading">
+       Education &amp; <em>recognition.</em>
+      </h2>
+     </div>
+     <span class="section-number">LEARNING</span>
     </div>
-    <span class="section-number">LEARNING</span>
-  </div>
-
-  <div class="education-feature">
-    <img src="GRADUATION%20PHOTO.JPG"
-         alt="Chinemelum Udemezue in her graduation gown">
-
-    <div>
-      <p class="eyebrow">2019 – 2024 · Covenant University</p>
+    <div class="education-feature">
+     <img alt="Chinemelum Udemezue at her graduation" src="GRADUATION%20PHOTO.JPG"/>
+     <div>
+      <p class="eyebrow">2019 &ndash; 2024 &middot; Covenant University</p>
       <h3>Bachelor of Engineering, Civil Engineering</h3>
       <p><strong>First Class Honours</strong></p>
       <p>CGPA: 4.75/5.00</p>
-      <p>Graduated among the top 15 students in a class of approximately 90.</p>
-      <p>Covenant University, Nigeria.</p>
+      <p>Ranked among the top 15 students in a class of approximately 90.</p>
+      <p>Covenant University, Ota, Nigeria.</p>
+     </div>
     </div>
-  </div>
-
-  <div class="detail-grid">
-    <article class="detail-card">
+    <div class="detail-grid">
+     <article class="detail-card">
       <p class="label">Academic recognition</p>
-      <h3>Registrar's Letter of Academic Excellence</h3>
+      <h3>Registrar&rsquo;s Letter of Academic Excellence</h3>
       <p>
-        Recognised for outstanding performance in Waste Management
-        Engineering during the 2022/2023 academic session.
+       Awarded for the highest overall performance in Waste Management Engineering during the 2022/2023 academic session, including the highest continuous assessment and examination scores.
       </p>
-      <a class="text-link" href="Registrar_2022-2023.pdf"
-         target="_blank" rel="noopener">View letter (PDF) ↗</a>
-    </article>
-
-    <article class="detail-card">
-      <p class="label">Additional qualification</p>
-      <h3>Diploma in Leadership Development</h3>
-      <p>Covenant University.</p>
-      <a class="text-link"
-         href="Udemezue%20Chinemelum%20Chiagoziem%20DLD%20Certificate.pdf"
-         target="_blank" rel="noopener">View diploma (PDF) ↗</a>
-    </article>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-
-<section class="section" id="experience">
-  <div class="section-top">
-    <div>
-      <p class="eyebrow">03 / Professional experience</p>
-      <h2 class="section-heading">Learning through <em>practice.</em></h2>
-      <p class="section-intro">
-        I began gaining work experience during my student internship, 
-        where I had the opportunity to learn and work on construction sites. 
-        Since then, I have continued to grow through my role in engineering 
-        consultancy, gaining a better understanding of how projects are 
-        planned and carried out.
+      <p>
+       Also recognised for strong performance in Hydrology, Hydraulics, Soil Mechanics I, Structural Design II, and Geotechnical Engineering and Applications.
       </p>
+      <a class="text-link" href="Registrar_2022-2023.pdf" rel="noopener" target="_blank">
+       View letter (PDF) &rarr;
+      </a>
+     </article>
+
+     <article class="detail-card">
+      <p class="label">
+       Additional qualification
+      </p>
+      <h3>
+       Diploma in Leadership Development
+      </h3>
+      <p>
+       Covenant University.
+      </p>
+      <a class="text-link" href="Udemezue%20Chinemelum%20Chiagoziem%20DLD%20Certificate.pdf" rel="noopener" target="_blank">
+       View diploma (PDF) &rarr;
+      </a>
+     </article>
     </div>
-    <span class="section-number">EXPERIENCE</span>
-  </div>
-
-  <!-- TREVI -->
-
-  <article class="entry">
-    <div class="entry-date">
-      2023<br>
+   </section>
+   <section class="section" id="experience">
+    <div class="section-top">
+     <div>
+      <p class="eyebrow">
+       03 / Professional experience
+      </p>
+      <h2 class="section-heading">
+       Learning through
+       <em>
+        practice.
+       </em>
+      </h2>
+      <p class="section-intro">
+       My professional experience has taken me from foundation engineering activities on construction sites to engineering consultancy assignments involving coastal and port infrastructure.
+      </p>
+     </div>
+     <span class="section-number">
+      EXPERIENCE
+     </span>
+    </div>
+    <article class="entry">
+     <div class="entry-date">
+      2023
+      <br/>
       Student internship
+     </div>
+     <div class="entry-content">
+      <h3>
+       Engineering Intern Trainee
+      </h3>
+      <h4>
+       TREVI Foundations &middot; Nigeria
+      </h4>
+      <p>
+       My first practical exposure to engineering came during my internship at TREVI Foundations. I was primarily assigned to a 25-storey development project, while also gaining exposure to activities at other project sites.
+      </p>
+      <p>
+       I gained experience in soil investigations and foundation testing. During soil investigations, I recorded test results, observed laboratory procedures and learnt how sieve analysis results were used to understand soil characteristics and assess site conditions.
+      </p>
+      <p>
+       I also participated in pile integrity and pile load testing. My responsibilities included taking and recording field readings throughout the testing process, from initial setup to completion. Other members of the team processed and interpreted the results.
+      </p>
+      <div class="preview-grid">
+       <article class="preview-card">
+        <img alt="Pile integrity testing" loading="lazy" src="PILE%20INTEGRITY%20TEST.jpg"/>
+        <p>
+         Participating in pile integrity testing.
+        </p>
+       </article>
+       <article class="preview-card">
+        <img alt="Pile load testing" loading="lazy" src="PILE%20LOAD%20TEST.jpg"/>
+        <p>
+         Taking and recording field readings during pile load testing.
+        </p>
+       </article>
+      </div>
+      <div class="gallery-cta">
+       <a class="text-link" href="trevi-gallery.html">
+        View TREVI Gallery &rarr;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="entry">
+     <div class="entry-date">
+      July 2025 &ndash; Present
+     </div>
+     <div class="entry-content">
+      <h3>
+       Graduate Engineer Consultant
+      </h3>
+      <h4>
+       CARES Group &middot; Lagos, Nigeria
+      </h4>
+      <p>
+       At CARES Group, I have gained experience in engineering consultancy through assignments involving dredging, coastal development and port infrastructure. My responsibilities have included preparing engineering drawings, checking project quantities, participating in site activities and preparing technical and proposal documents.
+      </p>
+      <p>
+       <strong>
+        Channel Layouts and Engineering Drawings
+       </strong>
+       <br/>
+       My first channel design assignment involved supporting the project engineer in preparing a navigation channel layout for a berth development project. On a subsequent port development assignment, I independently prepared cross-sections for the navigation channel using design information developed in accordance with PIANC guidelines.
+      </p>
+      <p>
+       <strong>
+        Site Surveys and Project Valuation
+       </strong>
+       <br/>
+       I participated in two site visits for a topographical survey, serving as an assistant site engineer. I supervised the survey team during the verification of Temporary Bench Mark (TBM) points and prepared reports for both visits. I also worked alongside another engineer to assess completed works against a contractor&rsquo;s valuation for a swimming pool facility. We independently carried out the assessment and jointly compiled the results.
+      </p>
+      <p>
+       <strong>
+        Quantity Checks and Project Documentation
+       </strong>
+       <br/>
+       I independently checked dredging quantities for two projects using Excel and outputs from specialist dredging software. I also prepared fee estimates and work programmes for proposals and tender submissions, contributed to tender documentation for a port development proposal, and prepared presentation slides for a digital transformation proposal.
+      </p>
+      <p>
+       <strong>
+        Technical Presentation and Professional Development
+       </strong>
+       <br/>
+       As part of my professional development, I independently researched, prepared and delivered a presentation on sheet pile retaining walls, covering their engineering principles and applications.
+      </p>
+      <div class="preview-grid">
+       <article class="preview-card">
+        <img alt="Technical presentation" loading="lazy" src="CHINEMELUM%20PRESENTING.jpg"/>
+        <p>
+         Delivering a technical presentation on sheet pile retaining walls.
+        </p>
+       </article>
+       <article class="preview-card">
+        <img alt="Topographical survey" loading="lazy" src="NIRAS%202.jpg"/>
+        <p>
+         Participating in topographical survey activities.
+        </p>
+       </article>
+       <article class="preview-card">
+        <img alt="Port infrastructure site visit" loading="lazy" src="DILAPITATED%20SHEET%20PILE%20WALL.jpg"/>
+        <p>
+         A site visit to observe existing port infrastructure.
+        </p>
+       </article>
+      </div>
+      <div class="gallery-cta">
+       <a class="text-link" href="cares-gallery.html">
+        View CARES Gallery &rarr;
+       </a>
+      </div>
+     </div>
+    </article>
+   </section>
+
+   <section class="section" id="research">
+    <div class="section-top">
+     <div>
+      <p class="eyebrow">
+       04 / Research &amp; publications
+      </p>
+      <h2 class="section-heading">
+       Research,
+       <em>
+        evidence
+       </em>
+       &amp; writing.
+      </h2>
+     </div>
+     <span class="section-number">
+      RESEARCH
+     </span>
     </div>
-
-    <div>
-      <h3>Engineering Intern Trainee</h3>
-      <h4>TREVI Foundations · Nigeria</h4>
-
-      <p>
-        My first practical exposure to the engineering profession came
-        during my internship at TREVI Foundations. I was primarily assigned
-        to the Quantum Luxury Towers project, a 25-storey development,
-        while also gaining exposure to activities at other project sites.
-      </p>
-
-      <p>
-        I was introduced to the testing and assessment processes used
-        in foundation engineering. During soil investigations, I recorded
-        test results, observed the laboratory team's procedures and learnt
-        how to interpret findings from sieve analysis results to
-        understand soil characteristics and what they could indicate
-        about site conditions.
-      </p>
-
-      <p>
-        I also participated in pile integrity and pile load testing
-        at Quantum Luxury Towers. I was involved from the initial setup
-        through the testing process, with my specific responsibility
-        being to take and record field readings. Other members of the
-        team processed and interpreted the results.
-      </p>
-
+    <div class="project-panel">
+     <p class="eyebrow">
+      UNDERGRADUATE RESEARCH
+     </p>
+     <h3>
+      Assessment of Industrial Effluent Impacts on Arobieye Stream
+     </h3>
+     <p>
+      <strong>
+       Covenant University
+      </strong>
+      <br/>
+      Published in
+      <em>
+       Scientific African
+      </em>
+      &middot; 2025
+     </p>
+     <p>
+      My undergraduate research investigated the effects of industrial effluent discharge on the water quality of Arobieye Stream in Ota, Nigeria. I participated in field sampling, statistical analysis and reporting, assessing indicators including chemical oxygen demand, phosphate, cadmium and microbiological parameters.
+     </p>
+     <p>
+      Water samples were collected before the discharge point, at the mixing point, downstream of the discharge, and directly from the industrial effluent. The findings showed elevated levels of selected chemical indicators, alongside high total coliform and
+      <em>
+       E. coli
+      </em>
+      counts. These results highlighted concerns about wastewater management and the effects of industrial discharge on the receiving water body.
+     </p>
+     <p>
+      The research allowed me to connect my longstanding concerns about environmental conditions with my professional interests, using engineering analysis and empirical evidence to understand environmental challenges and identify practical ways to minimise their impacts.
+     </p>
+     <p>
+      The work was subsequently published in
+      <em>
+       Scientific African
+      </em>
+      (2025), Article e02781. I am a co-author alongside my research supervisor and another contributor.
+     </p>
+     <a href="https://doi.org/10.1016/j.sciaf.2025.e02781" rel="noopener noreferrer" target="_blank">
+      Read the published research &rarr;
+     </a>
     </div>
-  </article>
-
-  <div class="gallery-heading">
-    <h3>TREVI Foundations · Site experience</h3>
-    <p>
-      Photographs from foundation testing and construction activities
-      during my student internship.
-    </p>
-  </div>
-
-  <div class="photo-gallery">
-
-    <article class="photo-card">
-      <img src="PILE%20INTEGRITY%20TEST.jpg"
-           alt="Chinemelum participating in pile integrity testing at Quantum Luxury Towers">
-      <div class="photo-caption">
-        <h4>Pile Integrity Testing · Quantum Luxury Towers</h4>
-        <p>
-          Participated in the testing of installed
-          bored piles by taking field readings.
-        </p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="PILE%20INTEGRITY%20TEST%202.jpg"
-           alt="Pile integrity testing field activity at Quantum Luxury Towers">
-      <div class="photo-caption">
-        <h4>Pile Integrity Testing · Field Activity</h4>
-        <p>
-          Participating in the pile integrity testing process.
-        </p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="PILE%20LOAD%20TEST.jpg"
-           alt="Chinemelum taking field readings during pile load testing">
-      <div class="photo-caption">
-        <h4>Pile Load Testing · Quantum Luxury Towers</h4>
-        <p>
-          Involved from setup through testing, with responsibility
-          for taking and recording field readings. Other team members
-          processed and interpreted the results.
-        </p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="COMPLETED%20BORED%20PILE.jpg"
-           alt="Completed bored pile at a construction site">
-      <div class="photo-caption">
-        <h4>Completed Bored Pile</h4>
-        <p>
-          A completed bored pile, documenting foundation construction
-          work encountered during the internship.
-        </p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="SHEET%20PILING%20OPERATIONS.jpg"
-           alt="Sheet piling operations at a construction site">
-      <div class="photo-caption">
-        <h4>Sheet Piling Operations</h4>
-        <p>
-          Construction activity observed during my exposure
-          to foundation and ground-support works.
-        </p>
-      </div>
-    </article>
-
-  </div>
-
-  <!-- CARES -->
-
-  <article class="entry">
-    <div class="entry-date">July 2025 – Present</div>
-
-    <div>
-      <h3>Graduate Engineer Consultant</h3>
-      <h4>CARES Group · Lagos, Nigeria</h4>
-
+    <div class="preview-grid">
+     <article class="preview-card">
+      <img alt="Research-site fieldwork" loading="lazy" src="CHINEMELUM%20ON%20RESEARCH%20SITE.jpg"/>
       <p>
-        Joining CARES Group marked a shift from learning engineering
-        principles on construction sites to seeing how consultancy
-        projects develop from an initial client requirement. One of
-        the most meaningful parts of my work has been being involved
-        in the process of understanding what a client wants to achieve
-        and helping translate that requirement into drawings,
-        technical information and reports.
+       At the Arobieye Stream study site during fieldwork.
       </p>
-
+     </article>
+     <article class="preview-card">
+      <img alt="Holding printed research copy" loading="lazy" src="DEFENSE%20PICTURE%20WITH%20PRINTED%20COPY%20OF%20RESERACH%20WORK.jpg"/>
       <p>
-        On one assignment, the client required a navigation
-        channel suitable for a vessel of a specified size. Working
-        with the project engineer, I used information from the
-        PIANC-based design prepared by another team member to
-        develop the channel layout. I also prepared sections of
-        the channel alignment. This information helped communicate
-        the channel requirements to the engineers responsible for
-        designing related port infrastructure, including the quay
-        wall, bollards and fenders.
+       With a printed copy of my completed undergraduate research.
       </p>
-
+     </article>
+     <article class="preview-card">
+      <img alt="Magazine cover" loading="lazy" src="ACEN%20COVER%20PAGE.jpg"/>
       <p>
-        On another project, I supported the project engineer
-        in preparing a channel layout after the PIANC design work,
-        helping illustrate a suitable route for the design vessel.
+       Cover of the May&ndash;August 2026 edition of The Consulting Engineer.
       </p>
-
-      <p>
-        My work has also included site activities and reporting.
-        During the first and second site visit for a topographical
-        survey, I served as an assistant site engineer, supervising the
-        survey team as they verified Temporary Bench Mark (TBM)
-        points. I prepared the reports for both visits.
-      </p>
-
-
-      <div class="detail-card" style="margin-top:22px;">
-        <p class="label">Other areas of project contribution</p>
-        <p>
-          My work has also included independent Excel-based checks
-          of dredging quantities against outputs from specialist
-          software, AutoCAD channel alignments and cross-sections,
-          technical and tender documentation, work programmes,
-          fee estimates and project presentations.
-        </p>
-      </div>
+     </article>
     </div>
-  </article>
-
-  <div class="gallery-heading">
-    <h3>CARES Group · Selected project experiences</h3>
-    <p>
-      Technical learning, project valuation, survey supervision
-      and exposure to coastal and port infrastructure.
-    </p>
-  </div>
-
-  <div class="photo-gallery">
-
-    <article class="photo-card">
-      <img src="CHINEMELUM%20PRESENTING.jpg"
-           alt="Chinemelum delivering a technical presentation on sheet pile retaining walls">
-      <div class="photo-caption">
-        <h4>Technical Presentation · Sheet Pile Retaining Walls</h4>
-        <p>
-          Independently researched, prepared and delivered a presentation
-          on the engineering principles and applications of sheet pile
-          retaining walls as part of my professional development
-          at CARES Group.
-        </p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="CARES%20PRESENTATION%20SLIDES%201.png"
-           alt="Selected slide from Chinemelum's sheet pile retaining walls presentation">
-      <div class="photo-caption">
-        <h4>Technical Presentation · Selected Slide</h4>
-        <p>
-          An excerpt from the presentation prepared and delivered
-          as part of my professional development.
-        </p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="CARES%20SITE%20EXPERIENCE.jpg"
-           alt="Chinemelum during a Sea Survival Swimming Pool project site visit">
-      <div class="photo-caption">
-        <h4>Sea Survival Swimming Pool · Site Valuation</h4>
-        <p>
-          Verified completed works against the contractor's valuation
-          and documented existing site conditions.
-        </p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="SEA%20SURVIVAL%20SITE%20VISIT.JPG"
-           alt="Sea Survival Swimming Pool project site during inspection">
-      <div class="photo-caption">
-        <h4>Sea Survival Swimming Pool · Site Conditions</h4>
-        <p>
-          Site photograph taken during the visit to assess completed
-          works and record project conditions.
-        </p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="NIRAS%202.jpg"
-           alt="Survey team carrying out topographical survey activities">
-      <div class="photo-caption">
-        <h4> Topographical Survey</h4>
-        <p>
-          Survey activities during the first and second site visits,
-          which I supervised as assistant site engineer. I also
-          prepared the reports for both visits.
-        </p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="NIGERDOCK%20EXPERIENCE.jpg"
-           alt="Chinemelum with her supervisor during a NigerDock port infrastructure visit">
-      <div class="photo-caption">
-        <h4> Port Infrastructure Visit</h4>
-        <p>
-          Site visit with my supervisor to observe existing port
-          infrastructure and considerations for port planning
-          and development.
-        </p>
-      </div>
-    </article>
-
-    <article class="photo-card">
-      <img src="DILAPITATED%20SHEET%20PILE%20WALL.jpg"
-           alt="Deteriorated sheet pile wall observed during the NigerDock site visit">
-      <div class="photo-caption">
-        <h4>Existing Port Infrastructure · Sheet Pile Wall</h4>
-        <p>
-          Photographic record of a deteriorated sheet pile wall
-          observed during the NigerDock visit, documenting an
-          existing infrastructure condition relevant to port planning.
-        </p>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<!-- RESEARCH AND PUBLICATIONS -->
-
-<section class="section" id="research">
-  <div class="section-top">
-    <div>
-      <p class="eyebrow">04 / Research & publications</p>
-      <h2 class="section-heading">Research, <em>evidence</em> & writing.</h2>
+    <div class="detail-card" style="margin-top:22px">
+     <p class="eyebrow">
+      PROFESSIONAL PUBLICATION
+     </p>
+     <h3 class="publication-title">
+      Port Development and Its Impact on Nigeria&rsquo;s Transportation System
+     </h3>
+     <p>
+      <em>
+       The Consulting Engineer
+      </em>
+      (TCE) &middot; May&ndash;August 2026 Edition
+     </p>
+     <p>
+      This article grew out of my professional experience at CARES Group. It examines the role of port development in Nigeria&rsquo;s transportation system and its wider infrastructure implications.
+     </p>
+     <p>
+      <strong>
+       Publisher:
+      </strong>
+      Association of Consulting Engineers Nigeria (ACEN)
+     </p>
+     <p>
+      <strong>
+       Authorship:
+      </strong>
+      Main Author
+     </p>
+     <div class="preview-grid">
+      <article class="preview-card">
+       <img alt="Published article first page" loading="lazy" src="ACEN%20FIRST%20PAGE.jpg"/>
+       <p>
+        First page of my published article.
+       </p>
+      </article>
+     </div>
     </div>
-    <span class="section-number">RESEARCH</span>
-  </div>
-
-  <div class="project-panel">
-    <p class="eyebrow">UNDERGRADUATE RESEARCH</p>
-
-    <h3>Assessment of Industrial Effluent Impacts on Arobieye Stream</h3>
-
-    <p><strong>Covenant University</strong><br>
-    Published in <em>Scientific African</em> · 2025</p>
-
-    <p>
-      My undergraduate research investigated how industrial effluent
-      affected the water quality of Arobieye Stream in Ota, Nigeria.
-      I took part in field sampling, statistical analysis and reporting,
-      assessing indicators including chemical oxygen demand, phosphate,
-      cadmium and microbiological parameters.
-    </p>
-
-    <p>
-      The findings showed elevated levels of selected chemical
-      indicators and high total coliform and E. coli counts in
-      samples collected at designated points along the stream
-      and directly from the industrial effluent. The results
-      highlighted concerns around wastewater management and the
-      effects of industrial discharge on the receiving water body.
-    </p>
-
-    <p>
-      The work was subsequently published in <strong>Scientific African</strong>
-      (2025), Article e02781. I am a <strong>co-author</strong>,
-      alongside my research supervisor and another contributor.
-    </p>
-
-    <a href="https://doi.org/10.1016/j.sciaf.2025.e02781"
-       target="_blank" rel="noopener noreferrer">
-      Read the published research ↗
-    </a>
-  </div>
-
-  <div class="gallery-heading">
-    <h3>Research process & fieldwork</h3>
-    <p>
-      Selected records of the study site, field investigation,
-      sample collection and research presentation.
-    </p>
-  </div>
-
-  <div class="photo-gallery">
-
-    <figure class="photo-card">
-      <img src="CHINEMELUM%20ON%20RESEARCH%20SITE.jpg"
-           alt="Chinemelum at the Arobieye Stream research site">
-      <figcaption class="photo-caption">
-        <strong>Fieldwork · Arobieye Stream</strong>
-        <p>
-          At the study site during fieldwork for my
-          undergraduate research.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="AFFECTED%20STREAM.jpg"
-           alt="Arobieye Stream study location">
-      <figcaption class="photo-caption">
-        <strong>Study Site · Arobieye Stream</strong>
-        <p>
-          The receiving water body investigated as part of the study.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="COLLECTED%20SAMPLES.jpg"
-           alt="Water samples collected during research">
-      <figcaption class="photo-caption">
-        <strong>Water Sample Collection</strong>
-        <p>
-          Samples collected for assessment of selected water
-          quality indicators.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="TAKING%20MEASUREMENTS.jpg"
-           alt="Field measurements during undergraduate research">
-      <figcaption class="photo-caption">
-        <strong>Field Measurements</strong>
-        <p>
-          Measurements recorded during the site investigation.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="GOOGLE%20EARTH%20LOCATION%20OF%20PROJECT%20SITE.jpg"
-           alt="Google Earth location of the Arobieye Stream research site">
-      <figcaption class="photo-caption">
-        <strong>Study Area</strong>
-        <p>
-          Google Earth view identifying the research location.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="DEFENSE%20PICTURE%20WITH%20PRINTED%20COPY%20OF%20RESERACH%20WORK.jpg"
-           alt="Chinemelum with a printed copy of her undergraduate research">
-      <figcaption class="photo-caption">
-        <strong>Research Presentation</strong>
-        <p>
-          With a printed copy of the completed undergraduate
-          research during the defence.
-        </p>
-      </figcaption>
-    </figure>
-
-  </div>
-
-  <div class="gallery-heading">
-    <h3>Professional publication · CARES Group</h3>
-  </div>
-
-  <div class="detail-card">
-    <p class="eyebrow">PROFESSIONAL PUBLICATION</p>
-
-    <h3 class="publication-title">
-      Port Development and Its Impact on Nigeria's Transportation System
-    </h3>
-
-    <p>
-      <em>The Consulting Engineer</em> (TCE) ·
-      May–August 2026 edition
-    </p>
-
-    <p>
-      This article grew out of my professional experience at CARES Group.
-      It considers the role of port development in Nigeria's transportation
-      system and its wider infrastructure implications.
-    </p>
-
-    <p><strong>Publisher:</strong> Association of Consulting Engineers Nigeria (ACEN)</p>
-    <p><strong>Authorship:</strong> Main author</p>
-  </div>
-
-  <div class="gallery-heading">
-    <h3>Publication evidence</h3>
-    <p>
-      The published article featured in the May–August 2026
-      edition of <em>The Consulting Engineer</em>.
-    </p>
-  </div>
-
-  <div class="photo-gallery">
-
-    <figure class="photo-card">
-      <img src="ACEN%20COVER%20PAGE.jpg"
-           alt="Cover of The Consulting Engineer, May to August 2026 edition">
-      <figcaption class="photo-caption">
-        <strong>Magazine Cover · The Consulting Engineer</strong>
-        <p>
-          May–August 2026 edition of the professional magazine
-          of the Association of Consulting Engineers Nigeria.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="ACEN%20FIRST%20PAGE.jpg"
-           alt="First page of Chinemelum's article in The Consulting Engineer">
-      <figcaption class="photo-caption">
-        <strong>Published Article</strong>
-        <p>
-          Opening page of my article, “Port Development and Its
-          Impact on Nigeria's Transportation System.”
-        </p>
-      </figcaption>
-    </figure>
-
-  </div>
-</section>
-
-<!-- CERTIFICATIONS -->
-
-<section class="section" id="certifications">
-  <div class="section-top">
-    <div>
-      <p class="eyebrow">05 / Certifications & professional development</p>
-      <h2 class="section-heading">Professional learning & <em>development.</em></h2>
+    <div class="gallery-cta">
+     <a class="text-link" href="research-gallery.html">
+      View Research Gallery &rarr;
+     </a>
     </div>
-    <span class="section-number">CONTINUED LEARNING</span>
-  </div>
+   </section>
 
-  <div class="detail-grid">
-
-    <article class="detail-card">
-      <p class="label">Health, safety & environment</p>
-      <h3>HSE Levels 1 & 2</h3>
-      <p>Training in Health, Safety and Environment · PSMI</p>
-      <a class="text-link"
-         href="Chinemelum_Udemezue_PSMI_HSE%201%20%26%202.pdf"
-         target="_blank" rel="noopener">View certificate ↗</a>
-    </article>
-
-    <article class="detail-card">
-      <p class="label">Health, safety & environment</p>
-      <h3>HSE Level 3</h3>
-      <p>Training in Environmental Impact Assessment · PSMI</p>
-      <a class="text-link"
-         href="Chinemelum_Udemezue_PSMI_HSE%203.pdf"
-         target="_blank" rel="noopener">View certificate ↗</a>
-    </article>
-
-    <article class="detail-card">
-      <p class="label">Project management</p>
-      <h3>Project Management</h3>
-      <p>Professional training in project management · PSMI</p>
-      <a class="text-link"
-         href="Chinemelum_Udemezue_PSMI_Project%20Management.pdf"
-         target="_blank" rel="noopener">View certificate ↗</a>
-    </article>
-
-    <article class="detail-card">
-      <p class="label">Climate & environment</p>
-      <h3>Climate Change and Health</h3>
-      <p>
-        Professional learning exploring the relationship between
-        climate change and human health · World Bank certificate
+   <section class="section" id="certifications">
+    <div class="section-top">
+     <div>
+      <p class="eyebrow">
+       05 / Certifications &amp; professional development
       </p>
-      <a class="text-link"
-         href="Chinemelum_Udemezue_Climate_Change_and_Health.pdf"
-         target="_blank" rel="noopener">View certificate ↗</a>
-    </article>
-
-  </div>
-</section>
-
-<!-- LEADERSHIP -->
-
-<section class="section" id="leadership">
-  <div class="section-top">
-    <div>
-      <p class="eyebrow">06 / Leadership & community engagement</p>
-      <h2 class="section-heading">Leadership, <em>mentorship</em> & service.</h2>
+      <h2 class="section-heading">
+       Professional learning &amp;
+       <em>
+        development.
+       </em>
+      </h2>
+     </div>
+     <span class="section-number">
+      CONTINUED LEARNING
+     </span>
     </div>
-    <span class="section-number">BEYOND ENGINEERING</span>
-  </div>
-
-  <div class="detail-grid">
-
-    <article class="detail-card">
-      <p class="label">Alumni leadership · 2026–Present</p>
-      <h3>General Secretary & Event Coordinator</h3>
-      <p>Covenant University Civil Engineering Alumni Association (CUCEA)</p>
-      <p>
-        Serving on an eight-member executive team, contributing
-        to alumni engagement and association activities, including
-        the SIWES Townhall and Convocation Awards fundraising initiatives.
+    <div class="cert-grid">
+     <article class="detail-card">
+      <p class="label">
+       Health, safety &amp; environment
       </p>
-    </article>
-
-    <article class="detail-card">
-      <p class="label">Student leadership · 2021–2022</p>
-      <h3>Communion Unit Executive</h3>
-      <p>Covenant University</p>
+      <h3>
+       HSE Levels 1 &amp; 2
+      </h3>
       <p>
-        Served as a member of the Communion Unit executive team,
-        responsible for planning unit meetings and preparing  
-        meeting agendas.
+       Health, Safety and Environment training &middot; PSMI
       </p>
-    </article>
-
-    <article class="detail-card">
-      <p class="label">Academic mentorship</p>
-      <h3>Peer Tutoring & Academic Support</h3>
-      <p>Covenant University</p>
+      <a class="text-link" href="Chinemelum_Udemezue_PSMI_HSE%201%20%26%202.pdf" rel="noopener" target="_blank">
+       View certificate &rarr;
+      </a>
+     </article>
+     <article class="detail-card">
+      <p class="label">
+       Health, safety &amp; environment
+      </p>
+      <h3>
+       HSE Level 3
+      </h3>
       <p>
-        Supported fellow Civil Engineering students through
-        peer learning, tutorials and academic guidance
-        across undergraduate levels.
+       Environmental Impact Assessment training &middot; PSMI
       </p>
-    </article>
-
-    <article class="detail-card">
-      <p class="label">Community service</p>
-      <h3>NYSC Medical Outreach</h3>
-      <p>Obalende, Lagos</p>
+      <a class="text-link" href="Chinemelum_Udemezue_PSMI_HSE%203.pdf" rel="noopener" target="_blank">
+       View certificate &rarr;
+      </a>
+     </article>
+     <article class="detail-card">
+      <p class="label">
+       Project management
+      </p>
+      <h3>
+       Project Management
+      </h3>
       <p>
-        Participated in a community medical outreach initiative
-        during the National Youth Service Corps programme.
+       Professional training &middot; PSMI
       </p>
-    </article>
-
-    <article class="detail-card">
-      <p class="label">Community outreach</p>
-      <h3>NYSC NAPTIP Outreach</h3>
-      <p>National Youth Service Corps</p>
+      <a class="text-link" href="Chinemelum_Udemezue_PSMI_Project%20Management.pdf" rel="noopener" target="_blank">
+       View certificate &rarr;
+      </a>
+     </article>
+     <article class="detail-card">
+      <p class="label">
+       Climate &amp; environment
+      </p>
+      <h3>
+       Climate Change and Health
+      </h3>
       <p>
-        Participated in an outreach activity associated with
-        the National Agency for the Prohibition of Trafficking
-        in Persons.
+       World Bank &middot; Professional development certificate
       </p>
-    </article>
-
-    <article class="detail-card">
-      <p class="label">Independent volunteering</p>
-      <h3>Business Development Support</h3>
-      <p>TOCNOC</p>
+      <a class="text-link" href="Chinemelum_Udemezue_Climate_Change_and_Health.pdf" rel="noopener" target="_blank">
+       View certificate &rarr;
+      </a>
+     </article>
+     <article class="detail-card">
+      <p class="label">
+       Digital skills
+      </p>
+      <h3>
+       Prompt Engineering Certificate
+      </h3>
       <p>
-        Volunteered to support a client in identifying and
-        recommending a suitable product intended to improve
-        maize yield.
+       Obttranslate in collaboration with Covenant University.
       </p>
+      <a class="text-link" href="Chinemelum%27s%20Prompt%20Engineering.pdf" rel="noopener" target="_blank">
+       View certificate &rarr;
+      </a>
+     </article>
+    </div>
+   </section>
+
+   <section class="section" id="leadership">
+    <div class="section-top">
+     <div>
+      <p class="eyebrow">
+       06 / Leadership &amp; community engagement
+      </p>
+      <h2 class="section-heading">
+       Leadership,
+       <em>
+        mentorship
+       </em>
+       &amp; service.
+      </h2>
+     </div>
+     <span class="section-number">
+      BEYOND ENGINEERING
+     </span>
+    </div>
+    <article class="entry">
+     <div class="entry-date">
+      2026 &ndash; Present
+     </div>
+     <div>
+      <h3>
+       General Secretary &amp; Event Coordinator
+      </h3>
+      <h4>
+       Covenant University Civil Engineering Alumni Association (CUCEA)
+      </h4>
+      <p>
+       I serve on an eight-member executive team, contributing to the organisation of alumni activities and the day-to-day running of the association.
+      </p>
+      <ul class="copy-list">
+       <li>
+        Prepare meeting agendas and record minutes, documenting key discussions, decisions and action points.
+       </li>
+       <li>
+        Coordinate alumni activities and support event planning, including the organisation of the SIWES Townhall.
+       </li>
+       <li>
+        Plan Convocation Awards fundraising initiatives by identifying proposed activities, preparing cost breakdowns and developing a budget.
+       </li>
+       <li>
+        Track and communicate fundraising progress through Instagram updates showing the percentage raised and the amount remaining.
+       </li>
+       <li>
+        Manage CUCEA&rsquo;s Instagram page by designing content with Canva and publishing updates on the association&rsquo;s activities and events.
+       </li>
+      </ul>
+     </div>
     </article>
+    <article class="entry">
+     <div class="entry-date">
+      2021 &ndash; 2022
+     </div>
+     <div>
+      <h3>
+       Communion Unit Executive
+      </h3>
+      <h4>
+       Covenant University
+      </h4>
+      <p>
+       Served as a member of the executive team, helping to organise unit meetings and prepare meeting agendas.
+      </p>
+     </div>
+    </article>
+    <article class="entry">
+     <div class="entry-date">
+      Undergraduate years
+     </div>
+     <div>
+      <h3>
+       Peer Tutoring &amp; Academic Support
+      </h3>
+      <h4>
+       Covenant University
+      </h4>
+      <ul class="copy-list">
+       <li>
+        Organised and participated in tutorial sessions for Civil Engineering students across 300&ndash;500 levels.
+       </li>
+       <li>
+        Provided informal academic support and guidance to fellow students, helping them understand course materials and prepare for assessments.
+       </li>
+      </ul>
+     </div>
+    </article>
+    <article class="entry">
+     <div class="entry-date">
+      2026
+     </div>
+     <div>
+      <h3>
+       Community Health Volunteer
+      </h3>
+      <h4>
+       Medical Community Development Service Group &middot; Obalende, Lagos
+      </h4>
+      <ul class="copy-list">
+       <li>
+        Participated in a cervical cancer awareness campaign, reaching approximately 30 women through community education.
+       </li>
+       <li>
+        Distributed educational materials and directed women to available free cervical cancer screening services.
+       </li>
+      </ul>
+     </div>
+    </article>
+    <article class="entry">
+     <div class="entry-date">
+      2025
+     </div>
+     <div>
+      <h3>
+       Community Development Service Volunteer
+      </h3>
+      <h4>
+       National Agency for the Prohibition of Trafficking in Persons (NAPTIP) Group &middot; Lagos
+      </h4>
+      <ul class="copy-list">
+       <li>
+        Participated in a public awareness outreach at a bus park, educating approximately 20 community members on human trafficking prevention.
+       </li>
+       <li>
+        Shared information on official reporting channels for suspected cases and ways communities can help prevent human trafficking.
+       </li>
+      </ul>
+     </div>
+    </article>
+    <article class="entry">
+     <div class="entry-date">
+      Independent volunteering
+     </div>
+     <div>
+      <h3>
+       Independent Volunteer Consultant
+      </h3>
+      <h4>
+       TOCNOC
+      </h4>
+      <p>
+       Provided informal product advisory support to clients by understanding the challenges they presented, researching suitable options and recommending products that addressed their needs. One assignment involved helping a client identify a product intended to improve maize yield.
+      </p>
+     </div>
+    </article>
+    <div class="gallery-cta">
+     <a class="text-link" href="leadership-gallery.html">
+      View Leadership &amp; Community Gallery &rarr;
+     </a>
+    </div>
+   </section>
 
-  </div>
-
-  <div class="gallery-heading">
-    <h3>Leadership & community engagement</h3>
+   <section class="vision" id="looking-ahead">
+    <p class="eyebrow">
+     07 / Looking ahead
+    </p>
+    <h2>
+     Building towards a future in energy and environmental engineering.
+    </h2>
     <p>
-      Photographs from alumni activities, student service,
-      peer learning and volunteering.
+     My dream is to become an energy expert in the oil and gas industry, specialising in reducing greenhouse gas emissions from oil and gas operations, minimising gas flaring and methane leaks, improving energy efficiency, and advancing carbon capture and management solutions.
     </p>
-  </div>
-
-  <div class="photo-gallery">
-
-    <figure class="photo-card">
-      <img src="CUCEA%20YEAR%20IN%20A%20PICTURE.jpg"
-           alt="Covenant University Civil Engineering Alumni Association first-year activities">
-      <figcaption class="photo-caption">
-        <strong>CUCEA · A Year in Review</strong>
-        <p>
-          Highlights of activities and initiatives during
-          the association's first year.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="COVENANT%20UNIVERSITY%20COMMUNION%20UNIT%20EXECUTIVES%202021-2022.jpg"
-           alt="Covenant University Communion Unit executives">
-      <figcaption class="photo-caption">
-        <strong>Communion Unit · Student Leadership</strong>
-        <p>
-          With fellow executives during my service with
-          the Covenant University Communion Unit.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="ME%20DURING%20A%20PEER%20TUTORIAL%20SESSION.jpg"
-           alt="Chinemelum during a peer tutorial session">
-      <figcaption class="photo-caption">
-        <strong>Peer Tutoring & Mentorship</strong>
-        <p>
-          Supporting fellow students through an academic
-          tutorial session.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="ME%20DURING%20NYSC%20MEDICAL%20OUTREACH%20AT%20OBALENDE%20LAGOS.jpg"
-           alt="Chinemelum during an NYSC medical outreach at Obalende, Lagos">
-      <figcaption class="photo-caption">
-        <strong>NYSC Medical Outreach · Obalende</strong>
-        <p>
-          Participating in a community medical outreach
-          during my NYSC service.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="NYSC%20NAPTIP%20OUTREACH%20NOT%20SO%20VISIBLE%20IN%20THIS%20PIC.jpg"
-           alt="Photograph from an NYSC NAPTIP outreach activity">
-      <figcaption class="photo-caption">
-        <strong>NYSC · NAPTIP Outreach</strong>
-        <p>
-          A photograph from the outreach activity during
-          my National Youth Service Corps programme.
-        </p>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <img src="VOLUNTEERING%20AT%20TOCNOC%20HELPING%20A%20CLIENT%20RECOMMEND%20A%20PRODUCT%20FOR%20MORE%20MAIZE%20YIELD.JPG"
-           alt="Chinemelum volunteering with a client at TOCNOC">
-      <figcaption class="photo-caption">
-        <strong>Independent Volunteering · TOCNOC</strong>
-        <p>
-          Helping a client consider a product recommendation
-          intended to improve maize yield.
-        </p>
-      </figcaption>
-    </figure>
-
-  </div>
-</section>
-
-<!-- FUTURE DIRECTION -->
-
-<section class="vision">
-  <p class="eyebrow">07 / Looking ahead</p>
-
-  <h2>Building towards a career in energy and environmental engineering.</h2>
-
-  <p>
-    Over the next five to ten years, I aim to become an energy and
-    environmental engineering specialist working within the oil
-    and gas industry. I want to contribute to practical projects
-    that reduce the environmental impact of existing operations—
-    particularly by cutting gas flaring, identifying and reducing
-    methane leaks, improving how facilities use energy, and
-    assessing where carbon capture can be applied effectively.
-  </p>
-
-  <p>
-    I hope to begin by strengthening my understanding of energy
-    systems and industrial processes while contributing to technical
-    assessments and project delivery. As I gain experience, I want
-    to take on greater responsibility for planning and leading
-    projects that deliver measurable improvements while recognising
-    the operational and commercial realities of the industry.
-  </p>
-
-  <p>
-    My long-term goal is to become a specialist who can connect
-    engineering analysis, environmental understanding and project
-    leadership to help energy companies make practical improvements
-    to the way they operate.
-  </p>
-</section>
-
-<!-- CONTACT -->
-
-<section class="section" id="contact">
-  <div class="section-top">
-    <div>
-      <p class="eyebrow">08 / Get in touch</p>
-      <h2 class="section-heading">Let's <em>connect.</em></h2>
-      <p class="section-intro">
-        For academic and professional opportunities, collaboration,
-        and conversations around engineering, environmental systems
-        and the energy industry.
+    <p>
+     I want to develop a strong understanding of energy systems and industrial processes so I can assess these challenges and contribute to developing and implementing practical engineering solutions. I am particularly interested in working on projects that help energy companies reduce emissions, use resources more efficiently and improve the environmental performance of their operations.
+    </p>
+    <p>
+     In the long term, I aspire to lead engineering projects and establish my own consultancy, providing specialised solutions to energy and environmental challenges in the oil and gas industry. I hope to build a career that combines technical expertise, practical problem-solving and project leadership, while contributing to more responsible energy production.
+    </p>
+   </section>
+   <section class="section" id="contact">
+    <div class="section-top">
+     <div>
+      <p class="eyebrow">
+       08 / Contact
       </p>
+      <h2 class="section-heading">
+       Let's
+       <em>
+        connect.
+       </em>
+      </h2>
+     </div>
+     <span class="section-number">
+      GET IN TOUCH
+     </span>
     </div>
-    <span class="section-number">CONTACT</span>
-  </div>
-
-  <div class="contact">
-    <p class="body-copy">
-      Chinemelum Udemezue<br>
-      Civil Engineering Graduate · Energy & Environment
-    </p>
-
-    <div class="contact-links">
-      <a href="https://www.linkedin.com/in/chinemelum-udemezue-752446204/"
-         target="_blank" rel="noopener">LinkedIn ↗</a>
-
-      <a href="Chinemelum_Udemezue_Resume.pdf"
-         target="_blank" rel="noopener">Download CV ↗</a>
-
-      <a href="mailto:nemelum14.udemezue@gmail.com">Email ↗</a>
+    <div class="contact">
+     <div class="body-copy">
+      <p>
+       I welcome opportunities to connect with professionals, organisations and individuals working in engineering, environmental management and the energy industry. I am also open to professional collaborations, learning opportunities and conversations that support my continued development.
+      </p>
+     </div>
+     <div class="contact-links">
+      <a href="https://www.linkedin.com/in/chinemelum-udemezue-752446204/" rel="noopener noreferrer" target="_blank">
+       LinkedIn &rarr;
+      </a>
+      <a href="Chinemelum_Udemezue_Resume.pdf" rel="noopener" target="_blank">
+       Download my CV &rarr;
+      </a>
+      <a href="mailto:nemelum14.udemezue@gmail.com">
+       Email me &rarr;
+      </a>
+     </div>
     </div>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  © 2026 CHINEMELUM UDEMEZUE · PROFESSIONAL PORTFOLIO
-</footer>
+   </section>
+  </main>
+  <footer>
+   CHINEMELUM UDEMEZUE &middot; ENGINEERING &middot; RESEARCH &middot; ENERGY
+  </footer>
+ </body>
+</html>
 
 </body>
 </html>
